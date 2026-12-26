@@ -1,0 +1,97 @@
+{
+  "description": "Genuine available sample product posters & design concept layouts. Add a new WebP/JPG inside assets/posters/ and register it here to display automatically.",
+  "note": "All posters below are sample design concepts created to demonstrate retail, food, salon, fitness, fashion, repair, and review-card layouts. Placeholder business details appear inside the artwork; no fake client testimonials are claimed.",
+  "categories": ["All", "Retail & Offers", "Food & Lifestyle", "Concept Showcase"],
+  "posters": [
+    {
+      "id": "grocery-essentials",
+      "title": "Grocery & Daily Essentials Store",
+      "category": "Retail & Offers",
+      "badge": "Sample Design Concept",
+      "aspect": "portrait",
+      "description": "Bright everyday grocery promotional concept showing product highlights, pricing callouts, home delivery badge, and a placeholder WhatsApp ordering footer.",
+      "imagePath": "assets/posters/grocery-essentials.webp",
+      "thumbnailPath": "assets/posters/grocery-essentials-thumb.webp"
+    },
+    {
+      "id": "diwali-festive-sale",
+      "title": "Diwali Festive Grand Sale Banner",
+      "category": "Retail & Offers",
+      "badge": "Sample Design Concept",
+      "aspect": "portrait",
+      "description": "Festive retail campaign concept designed for seasonal clothing and gifting promotions with warm marigold framing and a clear discount badge.",
+      "imagePath": "assets/posters/diwali-festive-sale.webp",
+      "thumbnailPath": "assets/posters/diwali-festive-sale-thumb.webp"
+    },
+    {
+      "id": "cafe-digital-menu",
+      "title": "Restaurant & Cafe Digital Menu",
+      "category": "Food & Lifestyle",
+      "badge": "Sample Design Concept",
+      "aspect": "portrait",
+      "description": "Combo-meal poster concept featuring bold price tags, food highlights, delivery badge, and a placeholder QR-to-menu block for cafes and cloud kitchens.",
+      "imagePath": "assets/posters/cafe-digital-menu.webp",
+      "thumbnailPath": "assets/posters/cafe-digital-menu-thumb.webp"
+    },
+    {
+      "id": "device-rescue-lab",
+      "title": "Device Rescue Lab — Electronics Repair",
+      "category": "Retail & Offers",
+      "badge": "Sample Design Concept",
+      "aspect": "portrait",
+      "description": "Electronics repair studio poster concept showcasing phone, laptop, and tablet repair services, before/after comparison graphic, and trust strip.",
+      "imagePath": "assets/posters/device-rescue-lab.webp",
+      "thumbnailPath": "assets/posters/device-rescue-lab-thumb.webp"
+    },
+    {
+      "id": "salon-next-look",
+      "title": "Hair Salon & Styling Promo Card",
+      "category": "Food & Lifestyle",
+      "badge": "Sample Design Concept",
+      "aspect": "landscape",
+      "description": "Editorial salon flyer concept presenting cut, color, care, and styling highlights with placeholder booking contact details.",
+      "imagePath": "assets/posters/salon-next-look.webp",
+      "thumbnailPath": "assets/posters/salon-next-look-thumb.webp"
+    },
+    {
+      "id": "fitness-studio",
+      "title": "Fitness Studio Promotional Concept",
+      "category": "Food & Lifestyle",
+      "badge": "Sample Design Concept",
+      "aspect": "landscape",
+      "description": "Dark-mode gym & fitness poster layout built around strong headline typography, session callout, and editable class schedule strip.",
+      "imagePath": "assets/posters/fitness-studio.webp",
+      "thumbnailPath": "assets/posters/fitness-studio-thumb.webp"
+    },
+    {
+      "id": "eco-refill-shop",
+      "title": "Eco-Refill Shop Brand Poster",
+      "category": "Concept Showcase",
+      "badge": "Sample Design Concept",
+      "aspect": "landscape",
+      "description": "Clean split-column retail poster concept for household refill stations and sustainable goods with placeholder store address details.",
+      "imagePath": "assets/posters/eco-refill-shop.webp",
+      "thumbnailPath": "assets/posters/eco-refill-shop-thumb.webp"
+    },
+    {
+      "id": "boutique-ethnic-fashion",
+      "title": "Ethnic Boutique Collection Lookbook",
+      "category": "Concept Showcase",
+      "badge": "Sample Design Concept",
+      "aspect": "portrait",
+      "description": "Editorial fashion poster concept for seasonal ethnic collections featuring framed typography and editable venue/date lines.",
+      "imagePath": "assets/posters/boutique-ethnic-fashion.webp",
+      "thumbnailPath": "assets/posters/boutique-ethnic-fashion-thumb.webp"
+    },
+    {
+      "id": "customer-review-card",
+      "title": "Customer Review Social Card Template",
+      "category": "Concept Showcase",
+      "badge": "Sample Template (Mock Text)",
+      "aspect": "portrait",
+      "description": "Reusable 5-star review graphic layout with placeholder customer name and quote text — meant to be populated with real verified customer feedback before business use.",
+      "imagePath": "assets/posters/customer-review-card.webp",
+      "thumbnailPath": "assets/posters/customer-review-card-thumb.webp"
+    }
+  ]
+}

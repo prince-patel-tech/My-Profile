@@ -1,0 +1,215 @@
+{
+  "name": "Prince Patel",
+  "roleLabel": "Software & Web Developer",
+  "location": "Uttar Pradesh, India",
+  "locationDetail": "Maharajganj & Lucknow, Uttar Pradesh, India",
+  "availability": "Available for suitable freelance projects",
+  "heroHeadline": "Building reliable websites and the digital services that power them.",
+  "businessPositioning": "Solutions Engineered for Small Business Growth.",
+  "heroSubline": "Practical web applications, interactive calculators, typing platforms, Excel workflows, and Zoho CRM support — built cleanly with long-term maintainability in mind.",
+  "heroChips": [
+    "Software & Web Developer",
+    "BCA Student",
+    "Computer Science Learner",
+    "Web Application Builder",
+    "Excel & Data Solutions",
+    "CRM Support Experience"
+  ],
+  "resumePath": "assets/documents/resume/Prince_Patel_Resume.pdf",
+  "resumeThumbnail": "assets/thumbnails/certs/resume-preview.webp",
+  "characterIllustration": "assets/images/prince-dev-character.svg",
+  "siteUrl": "https://prince-patel-tech.github.io/My-Profile/",
+  "aiBackendUrl": "",
+  "keydrift": {
+    "playUrl": "https://prince-patel-tech.github.io/Prince-Typing/",
+    "vercelUrl": "https://prince-typing-project.vercel.app",
+    "repoUrl": "https://github.com/prince-patel-tech/Prince-Typing",
+    "supabaseUrl": "https://nwkbrpbhkvlkmychrbje.supabase.co",
+    "supabasePublishableKey": "sb_publishable_v6FS0mbhYUgW95kme3jCjw_vE2g10Ep"
+  },
+  "voiceIntro": {
+    "audioPath": "assets/audio/prince-introduction.mp3",
+    "captionsPath": "assets/audio/prince-introduction.vtt",
+    "narratorLabel": "Voice narration — Indian English female narrator",
+    "transcript": "Meet Prince Patel, a software and web developer from Uttar Pradesh, India. He enjoys turning practical problems into useful digital products — from interactive web applications and calculators to typing games, productivity tools, and custom business websites. Alongside development, he brings hands-on experience in Zoho CRM support, Excel workflows, customer coordination, and everyday computer troubleshooting from his role at QP Pharma Limited. Explore his projects, verified certificates, and learning journey, or connect with him directly to discuss your next digital project."
+  },
+  "about": {
+    "title": "Turning practical problems into clean, dependable digital tools.",
+    "paragraphs": [
+      "I’m Prince Patel, a Software & Web Developer and current BCA student based in Uttar Pradesh, India. I focus on building practical digital products — responsive business websites, interactive calculators, typing games, study planners, and organized spreadsheet workflows.",
+      "Before expanding into full freelance web development, I worked as a CRM Support Executive at QP Pharma Limited (March 2025 – January 2026). That role sharpened my real-world experience with Zoho CRM workflows, customer communication, order tracking, invoice and quotation coordination, and logistics operations.",
+      "I care about clear code, accessible interfaces, fast static deployments with minimal hosting overhead, and honest technical communication."
+    ],
+    "highlights": [
+      {
+        "label": "Current Status",
+        "value": "BCA Student & Developer"
+      },
+      {
+        "label": "Industry Experience",
+        "value": "CRM Support Executive (11 mo)"
+      },
+      {
+        "label": "Problem Solving",
+        "value": "200+ C problems (self-reported)"
+      },
+      {
+        "label": "Open Source",
+        "value": "18 public GitHub repos"
+      }
+    ],
+    "selfReportedNote": "Note: The 200+ C programming problems figure is a self-reported practice milestone rather than an externally badged certification.",
+    "whyWorkWithMe": [
+      {
+        "title": "Low-overhead, maintainable web engineering",
+        "text": "Clean HTML, CSS, and JavaScript sites built to deploy reliably on static hosting like GitHub Pages or Vercel with zero bloated plugin stacks."
+      },
+      {
+        "title": "Interactive utilities, not just static pages",
+        "text": "Hands-on experience building calculators, matrix engines, Pomodoro planners, typing platforms, and responsive browser games."
+      },
+      {
+        "title": "Real customer & CRM operations background",
+        "text": "Experience handling client queries, order records, quotations, and Zoho CRM pipelines translates directly into practical business websites."
+      }
+    ]
+  },
+  "experience": [
+    {
+      "period": "Mar 2025 – Jan 2026",
+      "role": "CRM Support Executive",
+      "org": "QP Pharma Limited",
+      "location": "Chandigarh, India",
+      "summary": "Supported day-to-day customer operations and internal order coordination using Zoho CRM.",
+      "bullets": [
+        "Customer communication and query resolution",
+        "Order tracking and status documentation",
+        "Invoice and quotation coordination",
+        "Logistics and delivery coordination with internal teams",
+        "Zoho CRM workflow upkeep and structured record handling"
+      ]
+    },
+    {
+      "period": "2025 – Present",
+      "role": "Independent Web & Digital Solutions Builder",
+      "org": "Freelance / Personal Projects",
+      "location": "Uttar Pradesh, India",
+      "summary": "Designing and publishing open-source web tools, calculators, typing platforms, invitation pages, and practical small-business websites.",
+      "bullets": [
+        "Built 18 public repositories on GitHub covering web apps, calculators, and interactive browser games",
+        "Created KeyDrift — a PWA typing racing game with Supabase-backed global rankings",
+        "Completed verified coursework from Cisco Networking Academy, Deloitte/Forage, TCS iON, LinkedIn Learning, and Skill Course"
+      ]
+    },
+    {
+      "period": "Ongoing",
+      "role": "Bachelor of Computer Applications (BCA)",
+      "org": "Current Student",
+      "location": "India",
+      "summary": "Studying computer applications fundamentals including C programming, data structures, computer systems, and web technologies."
+    },
+    {
+      "period": "2024 – 2026",
+      "role": "Senior Secondary (CBSE) & ADCA Diploma",
+      "org": "CBSE & Rama Technical Institute",
+      "location": "Uttar Pradesh, India",
+      "summary": "Completed ADCA (Nov 2023 – Oct 2024, Grade A+, 788/900 — 87.56%) covering Fundamentals of Computer, Windows, MS Office, Internet, Tally, D.T.P, and C/C++."
+    }
+  ],
+  "services": [
+    {
+      "id": "business-websites",
+      "index": "01",
+      "title": "Professional Business Websites",
+      "description": "Fast, mobile-first landing pages and multi-section websites tailored for local businesses, clinics, coaching centers, and shops.",
+      "useCase": "Replace outdated PDF brochures with a responsive site featuring clear service details and one-tap WhatsApp contact.",
+      "tech": ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "GitHub Pages"],
+      "whatsappMessage": "Hi Prince! I would like to discuss a Professional Business Website for my business."
+    },
+    {
+      "id": "custom-web-apps",
+      "index": "02",
+      "title": "Custom Web Applications",
+      "description": "Interactive browser apps built around real workflows — dashboards, study planners, digital invitations, voting tools, and client portals.",
+      "useCase": "Turn repetitive manual tasks into a clean, accessible web tool usable on both phones and desktops.",
+      "tech": ["JavaScript", "TypeScript", "PWA", "Supabase"],
+      "whatsappMessage": "Hi Prince! I want to discuss a Custom Web Application project."
+    },
+    {
+      "id": "calculators-utilities",
+      "index": "03",
+      "title": "Calculators & Web Utilities",
+      "description": "Custom price estimators, GST/EMI calculators, matrix solvers, and tailored browser utilities with clear input validation.",
+      "useCase": "Help customers estimate costs instantly or speed up daily calculations right inside the browser.",
+      "tech": ["JavaScript ES6+", "Responsive UI", "LocalStorage"],
+      "whatsappMessage": "Hi Prince! I need a custom calculator or web utility."
+    },
+    {
+      "id": "web-to-apk",
+      "index": "04",
+      "title": "Web-to-APK Conversion",
+      "description": "Package an existing responsive website or PWA as an installable Android APK with custom app icon and splash screen.",
+      "useCase": "Give repeat customers a home-screen Android app without maintaining a separate native codebase.",
+      "tech": ["PWA", "Manifest / Service Worker", "WebView APK"],
+      "whatsappMessage": "Hi Prince! I want to convert my website into an Android APK."
+    },
+    {
+      "id": "excel-data",
+      "index": "05",
+      "title": "Excel & Data Solutions",
+      "description": "Structured spreadsheets, MIS reporting templates, lookup formulas, data cleaning, and Excel + AI workflow assistance.",
+      "useCase": "Organize raw order logs, inventory lists, or monthly summaries into readable, error-reduced sheets.",
+      "tech": ["Microsoft Excel", "Advanced Excel", "Excel + AI"],
+      "whatsappMessage": "Hi Prince! I need help with Excel spreadsheets or data organization."
+    },
+    {
+      "id": "zoho-crm",
+      "index": "06",
+      "title": "Zoho CRM Support",
+      "description": "Practical assistance with Zoho CRM pipelines, lead entry hygiene, order tracking fields, and customer coordination workflows.",
+      "useCase": "Support small teams moving from scattered chats and notebooks into structured CRM records.",
+      "tech": ["Zoho CRM", "Client Ops", "Documentation"],
+      "whatsappMessage": "Hi Prince! I’m looking for Zoho CRM support for my team."
+    },
+    {
+      "id": "troubleshooting",
+      "index": "07",
+      "title": "Technical Troubleshooting",
+      "description": "Hands-on help resolving everyday Windows/PC issues, browser glitches, software setup, and basic website repair.",
+      "useCase": "Fix broken static pages, outdated links, device slowdown, or office software configuration issues.",
+      "tech": ["Windows", "VS Code", "Browser DevTools", "GitHub"],
+      "whatsappMessage": "Hi Prince! I need technical troubleshooting assistance."
+    },
+    {
+      "id": "custom-digital",
+      "index": "08",
+      "title": "Custom Digital Solutions",
+      "description": "Sample promotional posters, digital event invitations, portfolio sites, and bespoke combinations built around your brief.",
+      "useCase": "Launch a cohesive digital presence combining a website, poster concepts, and direct enquiry links.",
+      "tech": ["Design Systems", "Responsive Web", "Digital Assets"],
+      "whatsappMessage": "Hi Prince! I have a custom digital project I’d like to discuss."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming",
+      "items": ["C", "Python (fundamentals)", "JavaScript"],
+      "note": "Supported by ADCA (C & C++), Mind Luster Python certificate, and active GitHub JavaScript repositories."
+    },
+    {
+      "category": "Web Development",
+      "items": ["HTML5", "CSS3", "Tailwind CSS", "Responsive UI", "Three.js (exploration)"],
+      "note": "Supported by Cisco & JS Institute HTML Essentials certificate and live GitHub Pages deployments."
+    },
+    {
+      "category": "Tools & Operations",
+      "items": ["GitHub", "VS Code", "Zoho CRM", "Computer Troubleshooting"],
+      "note": "Grounded in 11 months of CRM Support Executive experience at QP Pharma Limited."
+    },
+    {
+      "category": "Data & Productivity",
+      "items": ["Microsoft Excel", "Advanced Excel", "Excel + AI", "Data Entry & MIS"],
+      "note": "Supported by DEO (96%), Excel with A.I. Masterclass (87% exam), Cisco Intro to Data Science, and Deloitte Data Analytics Simulation."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "description": "Technical guides, C programming walkthroughs, Excel + AI notes, and BCA learning articles.",
+  "categories": ["All", "C Programming", "Excel + AI", "Web Development", "BCA Notes"],
+  "posts": [
+    {
+      "id": "c-binary-search-pointers",
+      "category": "C Programming",
+      "date": "May 2026",
+      "readTime": "4 min read",
+      "title": "How Binary Search & Pointers Work Together in C",
+      "excerpt": "A practical walkthrough of sorted-array halving, overflow-safe midpoint calculation, and pointer arithmetic in C.",
+      "content": [
+        "Binary search finds a target inside a sorted array in O(log n) steps by halving the search interval on every comparison instead of scanning one element at a time.",
+        "Always compute the midpoint using `mid = low + (high - low) / 2;` rather than `(low + high) / 2` to avoid signed integer overflow on very large indices.",
+        "When passing arrays into a C function (`int binarySearch(const int *arr, int n, int target)`), the array decays to a pointer to its first element. Passing the length `n` explicitly keeps the function safe and reusable.",
+        "Key habit: verify the array is sorted before binary searching, write base cases clearly (`low <= high`), and trace edge cases (empty array, first element, last element, missing target) by hand."
+      ]
+    },
+    {
+      "id": "excel-xlookup-ai-mis",
+      "category": "Excel + AI",
+      "date": "Apr 2026",
+      "readTime": "4 min read",
+      "title": "Practical XLOOKUP & AI Workflow Habits for Cleaner MIS Reports",
+      "excerpt": "Replace brittle nested VLOOKUPs with XLOOKUP, protect messy order tables, and use AI prompts responsibly to draft formula logic.",
+      "content": [
+        "Unlike `VLOOKUP`, `XLOOKUP` lets you search to the left or right, avoids hard-coded column index numbers that break when columns move, and offers a built-in `if_not_found` fallback message.",
+        "Example: `=XLOOKUP(A2, Orders[OrderID], Orders[Status], \"Not Found\")` stays readable for teammates reviewing your workbook months later.",
+        "Convert raw lists into Excel Tables (`Ctrl + T`) before building PivotTables or dashboards so new rows automatically expand formula ranges.",
+        "When using AI to generate Excel formulas, always inspect the output on 3–5 known sample rows (including blanks, duplicates, and text-formatted numbers) before trusting it in a live business report."
+      ]
+    },
+    {
+      "id": "static-sites-small-business",
+      "category": "Web Development",
+      "date": "Mar 2026",
+      "readTime": "3 min read",
+      "title": "Why Many Small Businesses Do Better With Fast Static Websites",
+      "excerpt": "Comparing clean HTML/CSS/JS static deployments on GitHub Pages with heavy CMS setups when you mainly need clarity, speed, and WhatsApp leads.",
+      "content": [
+        "A local clinic, coaching center, shop, or personal portfolio rarely needs a full database-driven CMS just to present services, timings, directions, and enquiry options.",
+        "Static websites ship clean HTML, CSS, and lightweight JavaScript straight to the browser — eliminating plugin update headaches, database downtime, and unnecessary hosting bills.",
+        "Pairs cleanly with direct WhatsApp links, validated static form handlers, and JSON content files so updating text, projects, or certificates stays simple.",
+        "Use a backend only when a real feature genuinely requires it: authentication, live databases (like KeyDrift’s Supabase leaderboard), private API keys, or payments."
+      ]
+    },
+    {
+      "id": "bca-sem-notes-study-flow",
+      "category": "BCA Notes",
+      "date": "Dec 2026",
+      "readTime": "3 min read",
+      "title": "Turning BCA Theory Into Working Code & Flash Summaries",
+      "excerpt": "Simple learning habits for balancing C programming, computer fundamentals, and real browser projects side by side.",
+      "content": [
+        "Whenever you read a concept like loops, recursion, matrices, or memory layout in class notes, write one tiny working program the same day so the idea sticks.",
+        "Keep a personal mistake log for C syntax traps — missing `&` in `scanf`, off-by-one array loops, integer division truncation, and uninitialized variables.",
+        "Combining coursework with small deployable web apps (like a Matrix Calculator or Pomodoro timer) builds both academic intuition and genuine portfolio evidence."
+      ]
+    }
+  ]
+}

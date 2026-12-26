@@ -1,0 +1,212 @@
+{
+  "description": "Verified public projects from https://github.com/prince-patel-tech. Live Demo URLs are only shown when HTTP 200 and verified as a working app (not a Jekyll README fallback).",
+  "githubProfileUrl": "https://github.com/prince-patel-tech",
+  "totalPublicRepos": 18,
+  "projects": [
+    {
+      "id": "keydrift",
+      "name": "KeyDrift — Typing Racing Game",
+      "category": "Games & Interactive",
+      "featured": true,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Distraction-free installable PWA combining precision typing practice with a vehicle racing garage, 10 distinct themes, Font Studio, mechanical keyboard audio, Indian Exam Mode, Weak Keys recovery, and Supabase-backed global leaderboard & private multiplayer rooms.",
+      "tech": ["JavaScript", "PWA", "Supabase", "CSS Design Tokens"],
+      "repoUrl": "https://github.com/prince-patel-tech/Prince-Typing",
+      "liveUrl": "https://prince-patel-tech.github.io/Prince-Typing/",
+      "alternateLiveUrl": "https://prince-typing-project.vercel.app",
+      "imagePath": "assets/images/projects/keydrift.webp",
+      "caseStudy": {
+        "problem": "Most typing tutors feel dry and disconnected from engaging feedback or mobile installability.",
+        "solution": "Built an offline-capable PWA combining accurate WPM/accuracy tracking with live race visuals, theme previews, keyboard sound synthesis, and an RLS-protected Supabase global leaderboard.",
+        "notes": "Live Supabase read-only leaderboard integration is connected directly inside this portfolio."
+      }
+    },
+    {
+      "id": "car-racing-3d",
+      "name": "Prince 3D Driving",
+      "category": "Games & Interactive",
+      "featured": true,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Browser-based 3D driving game built with Three.js (plus an offline zero-CDN fallback highway edition prince-drive.html sharing saved coins and unlocks). Latest iteration of Car-Racing-.",
+      "tech": ["JavaScript", "Three.js", "HTML5 Canvas", "LocalStorage"],
+      "repoUrl": "https://github.com/prince-patel-tech/Car-Racing-Game-2",
+      "liveUrl": "https://prince-patel-tech.github.io/Car-Racing-Game-2/",
+      "imagePath": "assets/images/projects/car-racing-3d.webp",
+      "caseStudy": {
+        "problem": "WebGL games often fail completely when CDN assets are slow or offline.",
+        "solution": "Included both a Three.js WebGL edition and a single-file zero-CDN fallback edition sharing local progress state.",
+        "notes": "Earlier iteration preserved separately at repo `Car-Racing-`."
+      }
+    },
+    {
+      "id": "matrix-calculator",
+      "name": "Pro Matrix Calculator",
+      "category": "Web Apps & Tools",
+      "featured": true,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Responsive mathematical web utility for multi-dimensional matrix operations including addition, multiplication, determinant, and transpose with instant browser evaluation and PWA manifest support.",
+      "tech": ["HTML5", "CSS3", "JavaScript", "Service Worker"],
+      "repoUrl": "https://github.com/prince-patel-tech/Matrix-Calculator",
+      "liveUrl": "https://prince-patel-tech.github.io/Matrix-Calculator/",
+      "imagePath": "assets/images/projects/matrix-calculator.webp",
+      "caseStudy": {
+        "problem": "Solving multi-step matrix problems manually while studying BCA mathematics is error-prone.",
+        "solution": "Created a clean browser calculator with zero page reloads and mobile-friendly matrix grids.",
+        "notes": "Deployed directly on GitHub Pages."
+      }
+    },
+    {
+      "id": "focusflow",
+      "name": "FocusFlow — Smart Pomodoro Planner",
+      "category": "Web Apps & Tools",
+      "featured": true,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Local-first, offline-ready, PWA-installable Pomodoro and study task manager built with IndexedDB — supporting timestamp-accurate timers, priorities, tags, List + Kanban views, subjects, and daily targets.",
+      "tech": ["JavaScript", "IndexedDB", "PWA", "CSS3"],
+      "repoUrl": "https://github.com/prince-patel-tech/POMODERO-",
+      "liveUrl": "https://prince-patel-tech.github.io/POMODERO-/",
+      "imagePath": "assets/images/projects/focusflow.webp",
+      "caseStudy": {
+        "problem": "Browser timers drift when tabs go to background, and student planners often require account sign-ups.",
+        "solution": "Used timestamp-based interval calculation paired with local IndexedDB persistence so no login or backend is required.",
+        "notes": "Zero server cost and works offline."
+      }
+    },
+    {
+      "id": "snackverse",
+      "name": "Prince’s SnackVerse",
+      "category": "Games & Interactive",
+      "featured": true,
+      "status": "Live on Vercel",
+      "statusTone": "live",
+      "summary": "Next.js Pages Router virtual food & puzzle game with claymorphism interface, Supabase authentication, PostgreSQL player data, friends, and community concepts.",
+      "tech": ["TypeScript", "Next.js", "Tailwind CSS", "Supabase"],
+      "repoUrl": "https://github.com/prince-patel-tech/snake-verse-p",
+      "liveUrl": "https://snake-verse-p.vercel.app/",
+      "imagePath": "assets/images/projects/snackverse.webp",
+      "caseStudy": {
+        "problem": "Deploying Next.js apps with SSR/API config on static GitHub Pages renders only the README.",
+        "solution": "Deployed properly on Vercel (`snake-verse-p.vercel.app`, HTTP 200 verified). Note: older repo `Snake-Verse` still has a broken 404 `homepage` pointing to `princepatel-patelji`.",
+        "notes": "`snake-verse-p` is the active deployed version; `Snake-Verse` and empty `snake-verse-b` are earlier/empty repos."
+      }
+    },
+    {
+      "id": "pro-3d-calculator",
+      "name": "Prince Pro Calculator 3D",
+      "category": "Web Apps & Tools",
+      "featured": true,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Tactile 3D-styled calculator built with HTML, CSS shadows, and JavaScript button-press feedback for responsive desktop and mobile use.",
+      "tech": ["HTML5", "CSS3", "JavaScript", "TypeScript (repo config)"],
+      "repoUrl": "https://github.com/prince-patel-tech/My-First-Calculator-",
+      "liveUrl": "https://prince-patel-tech.github.io/My-First-Calculator-/",
+      "imagePath": "assets/images/projects/pro-3d-calculator.webp",
+      "caseStudy": {
+        "problem": "Basic browser calculators often lack visual depth and comfortable mobile tap feedback.",
+        "solution": "Crafted raised tactile buttons with responsive layouts and real-time evaluation.",
+        "notes": "Repository note: the GitHub `README.md` currently holds pasted text from SnackVerse while the deployed `index.html` is Prince Pro Calculator 3D."
+      }
+    },
+    {
+      "id": "chai-catcher",
+      "name": "Chai Catcher: Desi Dash",
+      "category": "Games & Interactive",
+      "featured": true,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Dependency-free HTML5 Canvas arcade browser game with Indian street-chai theme, PWA support, fixed 3-second countdown, and endless survival mode. Latest fixed build superseding Food-Collect-Game and Food-Collecting-Game-2.0.",
+      "tech": ["JavaScript", "HTML5 Canvas", "PWA", "CSS3"],
+      "repoUrl": "https://github.com/prince-patel-tech/Chai-Game-2.0",
+      "liveUrl": "https://prince-patel-tech.github.io/Chai-Game-2.0/",
+      "imagePath": "assets/images/projects/chai-catcher.webp",
+      "caseStudy": {
+        "problem": "Earlier iterations mistakenly used the full round duration as the pre-game countdown and ended Endless mode immediately.",
+        "solution": "Debugged timer state machines into a crisp 3-second countdown and working survival timer.",
+        "notes": "Earlier versions remain visible on GitHub under `Food-Collect-Game` and `Food-Collecting-Game-2.0`."
+      }
+    },
+    {
+      "id": "prince-vote-quiz",
+      "name": "Prince Vote & Quiz",
+      "category": "Web Apps & Tools",
+      "featured": true,
+      "status": "Source Code Available",
+      "statusTone": "source",
+      "summary": "Next.js 14 PWA voting and quiz platform codebase featuring TypeScript, Supabase Postgres/RLS schema, live poll results, QR/WhatsApp sharing, auto quiz grading, and OTP auth architecture.",
+      "tech": ["Next.js 14", "TypeScript", "Tailwind CSS", "Supabase"],
+      "repoUrl": "https://github.com/prince-patel-tech/prince-vote-quiz",
+      "liveUrl": "",
+      "imagePath": "",
+      "caseStudy": {
+        "problem": "Next.js Pages Router apps require a Node/Vercel build rather than static GitHub Pages.",
+        "solution": "Honest status: GitHub Pages currently shows only the README fallback, so this project is marked Source Code Available until deployed to Vercel with Supabase env secrets.",
+        "notes": "Full SQL schema, scoring tests, and UI components are viewable in the repository."
+      }
+    },
+    {
+      "id": "theme-studio",
+      "name": "Theme Section — 16-Style Design Studio",
+      "category": "Web Apps & Tools",
+      "featured": false,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Standalone interactive design style explorer created to help prospective clients compare visual directions before committing to a website layout.",
+      "tech": ["HTML5", "CSS Variables", "JavaScript"],
+      "repoUrl": "https://github.com/prince-patel-tech/Theme-Section",
+      "liveUrl": "https://prince-patel-tech.github.io/Theme-Section/",
+      "imagePath": "assets/images/projects/theme-studio.webp"
+    },
+    {
+      "id": "number-game",
+      "name": "Guess The Number — Prince Edition",
+      "category": "Games & Interactive",
+      "featured": false,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Classic algorithmic number-guessing web game with difficulty levels, service worker offline support, and PWA manifest.",
+      "tech": ["HTML5", "JavaScript", "Service Worker", "PWA"],
+      "repoUrl": "https://github.com/prince-patel-tech/Number-Game-",
+      "liveUrl": "https://prince-patel-tech.github.io/Number-Game-/",
+      "imagePath": "assets/images/projects/number-game.webp"
+    },
+    {
+      "id": "invitation-website",
+      "name": "Shubh Vivah — Digital Wedding Invitation",
+      "category": "Websites & Portfolios",
+      "featured": false,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Custom Hindi digital wedding invitation microsite (शुभ विवाह - विशाल और निक्की) built with responsive CSS layouts and interactive event presentation.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "repoUrl": "https://github.com/prince-patel-tech/Invitation_1",
+      "liveUrl": "https://prince-patel-tech.github.io/Invitation_1/",
+      "imagePath": "assets/images/projects/invitation.webp"
+    },
+    {
+      "id": "my-profile",
+      "name": "Portfolio Website (My-Profile)",
+      "category": "Websites & Portfolios",
+      "featured": false,
+      "status": "Live Demo Verified",
+      "statusTone": "live",
+      "summary": "Primary personal developer portfolio repository hosted on GitHub Pages — superseded by this redesigned Technical Editorial edition.",
+      "tech": ["HTML5", "CSS3", "JavaScript", "JSON CMS"],
+      "repoUrl": "https://github.com/prince-patel-tech/My-Profile",
+      "liveUrl": "https://prince-patel-tech.github.io/My-Profile/",
+      "imagePath": ""
+    }
+  ],
+  "archiveRepos": [
+    { "name": "Car-Racing-", "note": "Earlier iteration of Prince 3D Driving (use Car-Racing-Game-2)" },
+    { "name": "Food-Collecting-Game-2.0", "note": "Earlier iteration of Chai Catcher: Desi Dash (use Chai-Game-2.0)" },
+    { "name": "Food-Collect-Game", "note": "Initial build of Chai Catcher: Desi Dash" },
+    { "name": "Snake-Verse", "note": "Earlier repo; GitHub homepage field points to broken 404 princepatel-patelji URL (use snake-verse-p.vercel.app)" },
+    { "name": "snake-verse-b", "note": "Empty repository without GitHub Pages" },
+    { "name": "New-Proper-Best-PortFolio", "note": "Previous portfolio archive version (HTTP 200)" }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "description": "Verified original certificates, masterclasses, job simulations, and awards belonging to Prince Patel. Add new entries here to display them automatically on the website.",
+  "summaryNote": "13 unique documented credentials & awards organized from 20 supplied PDF files (duplicates merged, supporting score reports linked to their primary credential, LinkedIn export excluded from award claims).",
+  "categories": [
+    "All",
+    "Programming & Computer Science",
+    "Artificial Intelligence & Generative AI",
+    "Excel, Data & Office Automation",
+    "CRM & Professional Development",
+    "SEO & Digital Marketing",
+    "Academic Achievements & Awards"
+  ],
+  "certificates": [
+    {
+      "id": "cisco-html-essentials",
+      "title": "HTML Essentials",
+      "issuer": "Cisco Networking Academy & JS Institute",
+      "issueDate": "23 Dec 2026",
+      "credentialId": "4bfc6002-0085-415c-a2a5-4542b5c7d437",
+      "category": "Programming & Computer Science",
+      "type": "Technical Course",
+      "description": "Covers semantic HTML5 document structure, accessible navigation, forms with basic validation, tables, multimedia elements, and how HTML connects with CSS and JavaScript.",
+      "pdfPath": "assets/documents/certificates/cisco-html-essentials.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/cisco-html.webp",
+      "verificationUrl": "",
+      "featured": true,
+      "supportingDocuments": [
+        {
+          "label": "Statement of Achievement (Skills Breakdown)",
+          "pdfPath": "assets/documents/certificates/cisco-html-essentials-statement.pdf"
+        }
+      ]
+    },
+    {
+      "id": "deloitte-data-analytics",
+      "title": "Data Analytics Job Simulation",
+      "issuer": "Deloitte (via Forage)",
+      "issueDate": "23 Dec 2026",
+      "credentialId": "Enrolment: 7FHeJhiPW8BjArfxx · User: 69d360aa81f109413000a1d4",
+      "category": "Excel, Data & Office Automation",
+      "type": "Professional Certification",
+      "description": "Completed practical simulation tasks in data analysis and forensic technology between April 2026 and December 2026.",
+      "pdfPath": "assets/documents/certificates/deloitte-data-analytics-forage.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/deloitte-forage.webp",
+      "verificationUrl": "",
+      "featured": true,
+      "supportingDocuments": []
+    },
+    {
+      "id": "cisco-intro-data-science",
+      "title": "Introduction to Data Science",
+      "issuer": "Cisco Networking Academy",
+      "issueDate": "22 Dec 2026",
+      "credentialId": "412e43ad-3be9-4818-bf74-6e1c7c261d46",
+      "category": "Artificial Intelligence & Generative AI",
+      "type": "Technical Course",
+      "description": "Introduces the promises and challenges of data analytics, the role of data in AI and machine learning, and foundational data career pathways.",
+      "pdfPath": "assets/documents/certificates/cisco-intro-data-science.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/cisco-data-science.webp",
+      "verificationUrl": "",
+      "featured": true,
+      "supportingDocuments": [
+        {
+          "label": "Verified Badge Certificate Copy",
+          "pdfPath": "assets/documents/certificates/cisco-intro-data-science-badge.pdf"
+        }
+      ]
+    },
+    {
+      "id": "excel-ai-masterclass",
+      "title": "Microsoft Excel with A.I. Masterclass (Self Learning)",
+      "issuer": "Skill Course (Mentor: Satish Dhawale)",
+      "issueDate": "09 Apr 2026",
+      "credentialId": "SC-BC776A18B4",
+      "scoreBadge": "87% Exam (26/30)",
+      "category": "Excel, Data & Office Automation",
+      "type": "Masterclass",
+      "description": "Self-learning masterclass focused on modern Excel workflows paired with AI tools. Supporting final exam result records 87% (26/30, Pass, 14m 03s).",
+      "pdfPath": "assets/documents/certificates/cert-excel-ai.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/cert-excel-ai.webp",
+      "verificationUrl": "",
+      "featured": true,
+      "supportingDocuments": [
+        {
+          "label": "Final Exam Result (87%, 26/30, 14m 03s)",
+          "pdfPath": "assets/documents/results/excel-ai-exam-result.pdf"
+        }
+      ]
+    },
+    {
+      "id": "deo-mastery",
+      "title": "Data Entry Operations (DEO) Course",
+      "issuer": "Best Computer Technology (MSME & ISO 9001:2015)",
+      "issueDate": "2026",
+      "credentialId": "BCT/2026/144355",
+      "scoreBadge": "96% Score",
+      "category": "Excel, Data & Office Automation",
+      "type": "Professional Certification",
+      "description": "Completed the Data Entry Operations program with 96% score, covering accurate data entry, formatting, and structured record handling.",
+      "pdfPath": "assets/documents/certificates/cert-deo.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/cert-deo.webp",
+      "verificationUrl": "",
+      "featured": true,
+      "supportingDocuments": []
+    },
+    {
+      "id": "tcs-ion-career-edge",
+      "title": "TCS iON Career Edge – Young Professional",
+      "issuer": "TCS iON, Tata Consultancy Services",
+      "issueDate": "30 Mar 2026",
+      "credentialId": "272697-30524150-1016",
+      "scoreBadge": "Final Assessment 28/30",
+      "category": "CRM & Professional Development",
+      "type": "Professional Certification",
+      "description": "Covers communication, presentation skills, resume & email writing, business etiquette, accounting fundamentals, IT foundational skills, and an overview of AI. Valid through 30 Mar 2027.",
+      "pdfPath": "assets/documents/certificates/cert-tcs-ion.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/cert-tcs-ion.webp",
+      "verificationUrl": "",
+      "featured": true,
+      "supportingDocuments": [
+        {
+          "label": "Participant Activity Details (All 9 Assessments Passed)",
+          "pdfPath": "assets/documents/results/tcs-ion-activity-report.pdf"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-generative-ai",
+      "title": "What Is Generative AI?",
+      "issuer": "LinkedIn Learning",
+      "issueDate": "29 Apr 2026",
+      "credentialId": "bfdd75ef9ce6bfe7bf6f6374e5744359041d8bc3c13c0def90a69182839ae7a2",
+      "scoreBadge": "2.00 CPE Credits",
+      "category": "Artificial Intelligence & Generative AI",
+      "type": "Technical Course",
+      "description": "Introductory course covering Generative AI concepts, tools, and practical AI foundations (1 hr 3 min self-study, NASBA CPE edition).",
+      "pdfPath": "assets/documents/certificates/cert-linkedin-generative-ai.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/cert-linkedin-ai.webp",
+      "verificationUrl": "",
+      "featured": false,
+      "supportingDocuments": [
+        {
+          "label": "Standard Course Completion Copy (ID: aac3a118...)",
+          "pdfPath": "assets/documents/certificates/linkedin-generative-ai-completion.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rama-adca",
+      "title": "Advance Diploma in Computer Applications (ADCA)",
+      "issuer": "Rama Technical Institute, Gorakhpur",
+      "issueDate": "10 Nov 2024",
+      "credentialId": "Roll: MRJ487 · Sl. 9784",
+      "scoreBadge": "Grade A+ · 87.56%",
+      "category": "Programming & Computer Science",
+      "type": "Academic Achievement",
+      "description": "One-year diploma (Nov 2023 – Oct 2024) totaling 788/900 marks: Computer Fundamentals (88), Windows (89), MS Office (85), Internet (87), Accounting with Tally (80), D.T.P (85), Prog. C & C++ (86), and Project (188/200).",
+      "pdfPath": "assets/documents/certificates/rama-adca-certificate.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/rama-adca-cert.webp",
+      "verificationUrl": "",
+      "featured": true,
+      "supportingDocuments": [
+        {
+          "label": "ADCA Statement of Marks (788/900)",
+          "pdfPath": "assets/documents/results/rama-adca-marksheet.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mindluster-python",
+      "title": "professional Python — Certificate of Achievement",
+      "issuer": "Mind Luster",
+      "issueDate": "04 Aug 2025",
+      "credentialId": "001c1c5f",
+      "category": "Programming & Computer Science",
+      "type": "Technical Course",
+      "description": "Introductory course completion in Python syntax and programming fundamentals.",
+      "pdfPath": "assets/documents/certificates/cert-python-mindluster.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/cert-python.webp",
+      "verificationUrl": "",
+      "featured": false,
+      "supportingDocuments": []
+    },
+    {
+      "id": "nestle-resilience",
+      "title": "Nestlé E-learning 2026 | Resilience",
+      "issuer": "Nestlé Needs YOUth (Nesternship)",
+      "issueDate": "2026",
+      "credentialId": "",
+      "category": "CRM & Professional Development",
+      "type": "Professional Certification",
+      "description": "Completed the Nestlé Nesternship resilience e-learning module focused on adaptability and workplace readiness.",
+      "pdfPath": "assets/documents/certificates/nestle-resilience-2026.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/nestle-resilience.webp",
+      "verificationUrl": "",
+      "featured": false,
+      "supportingDocuments": []
+    },
+    {
+      "id": "semrush-smm",
+      "title": "Social Media Marketing Crash Course",
+      "issuer": "Semrush Academy",
+      "issueDate": "Valid until 17 Oct 2027",
+      "credentialId": "6a8f380ffd · Exam id-13",
+      "category": "SEO & Digital Marketing",
+      "type": "Technical Course",
+      "description": "Digital marketing crash course taught by Janet Machuka covering social media planning, audience engagement, and content fundamentals.",
+      "pdfPath": "assets/documents/certificates/cert-semrush-smm.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/cert-semrush-smm.webp",
+      "verificationUrl": "",
+      "featured": false,
+      "supportingDocuments": []
+    },
+    {
+      "id": "semrush-seo",
+      "title": "Semrush SEO Crash Course with Brian Dean",
+      "issuer": "Semrush Academy",
+      "issueDate": "Expired 19 Jan 2026",
+      "credentialId": "75d846ea53 · Exam id-2",
+      "scoreBadge": "Expired Jan 2026",
+      "category": "SEO & Digital Marketing",
+      "type": "Technical Course",
+      "description": "Completed SEO crash course covering on-page optimization, keyword fundamentals, and search visibility basics. Certificate validity ended 19.01.2026.",
+      "pdfPath": "assets/documents/certificates/cert-semrush-seo.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/cert-semrush-seo.webp",
+      "verificationUrl": "",
+      "featured": false,
+      "supportingDocuments": []
+    },
+    {
+      "id": "maharajganj-talent-search",
+      "title": "Maharajganj Talent Search Contest — 3rd Rank",
+      "issuer": "Maharajganj District Schools’ Association (M.D.S.A.)",
+      "issueDate": "Nov 2019",
+      "credentialId": "Group B · Roll No. 240019",
+      "scoreBadge": "3rd Rank",
+      "category": "Academic Achievements & Awards",
+      "type": "Award",
+      "description": "Awarded 3rd Rank in Group B of the district-level Maharajganj Talent Search Contest while representing St. Paul’s Convent School, Bismil Nagar, Maharajganj.",
+      "pdfPath": "assets/documents/awards/maharajganj-talent-search-3rd-rank.pdf",
+      "thumbnailPath": "assets/thumbnails/certs/talent-search-award.webp",
+      "verificationUrl": "",
+      "featured": true,
+      "supportingDocuments": []
+    }
+  ]
+}
