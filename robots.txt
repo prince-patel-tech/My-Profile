@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prince-patel-tech.github.io/My-Profile/sitemap.xml
