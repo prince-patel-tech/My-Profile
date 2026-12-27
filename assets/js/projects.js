@@ -66,8 +66,11 @@ window.Portfolio = window.Portfolio || {};
                   ${repoHref
                     ? `<a href="${repoHref}" target="_blank" rel="noopener noreferrer" class="btn btn--sm">GitHub</a>`
                     : ''}
+                  ${p.detailPage
+                    ? `<a href="${P.safeUrl(p.detailPage)}" class="btn btn--sm">Project Page</a>`
+                    : ''}
                   ${p.caseStudy
-                    ? `<button type="button" class="btn btn--ghost btn--sm" data-case-study="${P.esc(p.id)}">Details</button>`
+                    ? `<button type="button" class="btn btn--ghost btn--sm" data-case-study="${P.esc(p.id)}">Quick View</button>`
                     : ''}
                 </div>
               </div>
@@ -100,6 +103,7 @@ window.Portfolio = window.Portfolio || {};
           </div>
           <div style="display:flex; flex-wrap:wrap; gap:0.55rem; margin-top:1.35rem; padding-top:1rem; border-top:1px solid var(--border);">
             ${liveHref ? `<a href="${liveHref}" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Open Live Demo ↗</a>` : ''}
+            ${p.detailPage ? `<a href="${P.safeUrl(p.detailPage)}" class="btn btn--accent btn--sm">Full Project Page</a>` : ''}
             ${p.alternateLiveUrl ? `<a href="${P.safeUrl(p.alternateLiveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn--sm">Alternate Live URL ↗</a>` : ''}
             ${repoHref ? `<a href="${repoHref}" target="_blank" rel="noopener noreferrer" class="btn btn--sm">GitHub Source ↗</a>` : ''}
           </div>

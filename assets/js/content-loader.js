@@ -14,7 +14,7 @@ window.Portfolio = window.Portfolio || {};
   P.safeUrl = function (url) {
     if (!url || typeof url !== 'string') return '';
     const trimmed = url.trim();
-    if (/^(https?:\/\/|mailto:|tel:|#|\.\/|[a-zA-Z0-9_\-./]+\.(?:pdf|webp|png|jpe?g|svg|mp3|vtt))$/i.test(trimmed)) {
+    if (/^(https?:\/\/|mailto:|tel:|#|\.\/|[a-zA-Z0-9_\-./]+\.(?:html|pdf|webp|png|jpe?g|svg|mp3|vtt))$/i.test(trimmed)) {
       return trimmed;
     }
     // Allow relative paths with safe chars or https URLs with query strings

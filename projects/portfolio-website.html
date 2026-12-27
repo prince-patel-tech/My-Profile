@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="editorial-ink">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website Architecture | Prince Patel</title>
+  <meta name="description" content="Technical Editorial personal developer portfolio of Prince Patel (My-Profile) featuring 16 CSS-token themes, JSON CMS architecture, live KeyDrift rankings, PDF viewer, and technical SEO.">
+  <meta name="author" content="Prince Patel">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#F6F3EC">
+  <link rel="canonical" href="https://prince-patel-tech.github.io/My-Profile/projects/portfolio-website.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Prince Patel">
+  <meta property="og:title" content="Portfolio Website Architecture | Prince Patel">
+  <meta property="og:description" content="Technical Editorial personal developer portfolio of Prince Patel (My-Profile) featuring 16 CSS-token themes, JSON CMS architecture, live KeyDrift rankings, PDF viewer, and technical SEO.">
+  <meta property="og:url" content="https://prince-patel-tech.github.io/My-Profile/projects/portfolio-website.html">
+  <meta property="og:image" content="https://prince-patel-tech.github.io/My-Profile/assets/images/og-preview.png">
+  <meta property="og:image:alt" content="Open Graph preview of Prince Patel's Technical Editorial portfolio website">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Portfolio Website Architecture | Prince Patel">
+  <meta name="twitter:description" content="Technical Editorial personal developer portfolio of Prince Patel (My-Profile) featuring 16 CSS-token themes, JSON CMS architecture, live KeyDrift rankings, PDF viewer, and technical SEO.">
+  <meta name="twitter:image" content="https://prince-patel-tech.github.io/My-Profile/assets/images/og-preview.png">
+
+  <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Prince Patel",
+                                                   "item":  "https://prince-patel-tech.github.io/My-Profile/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Projects",
+                                                   "item":  "https://prince-patel-tech.github.io/My-Profile/#projects"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  3,
+                                                   "name":  "Portfolio Website (My-Profile)",
+                                                   "item":  "https://prince-patel-tech.github.io/My-Profile/projects/portfolio-website.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "SoftwareSourceCode",
+                       "name":  "Portfolio Website (My-Profile)",
+                       "description":  "Technical Editorial personal developer portfolio of Prince Patel (My-Profile) featuring 16 CSS-token themes, JSON CMS architecture, live KeyDrift rankings, PDF viewer, and technical SEO.",
+                       "url":  "https://prince-patel-tech.github.io/My-Profile/projects/portfolio-website.html",
+                       "codeRepository":  "https://github.com/prince-patel-tech/My-Profile",
+                       "programmingLanguage":  "HTML5, CSS3, JavaScript, JSON CMS, Structured Data / SEO",
+                       "dateCreated":  "2026-10-16",
+                       "dateModified":  "2026-12-27",
+                       "author":  {
+                                      "@id":  "https://prince-patel-tech.github.io/My-Profile/#person",
+                                      "@type":  "Person",
+                                      "name":  "Prince Patel",
+                                      "url":  "https://prince-patel-tech.github.io/My-Profile/"
+                                  },
+                       "image":  "https://prince-patel-tech.github.io/My-Profile/assets/images/og-preview.png"
+                   }
+               ]
+}
+  </script>
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('prince_portfolio_theme_v2');
+        if (saved) document.documentElement.setAttribute('data-theme', saved);
+        if (localStorage.getItem('prince_portfolio_high_contrast') === '1') {
+          document.documentElement.classList.add('high-contrast');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/project-page.css">
+</head>
+<body>
+  <a href="#main-content" class="sr-only skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <a href="../index.html" class="brand" aria-label="Prince Patel — Official Portfolio">
+        <span class="brand__mark" aria-hidden="true">PP</span>
+        <span class="brand__text">Prince Patel</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Project page navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#services">Services</a>
+        <a href="../index.html#projects" class="is-active">Projects</a>
+        <a href="../index.html#keydrift">KeyDrift Top 10</a>
+        <a href="../index.html#certifications">Certificates</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="../index.html#projects" class="btn btn--sm">&larr; All Projects</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Prince Patel</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Portfolio Website (My-Profile)</span>
+        </nav>
+
+        <div class="project-hero__grid">
+          <div>
+            <div class="project-hero__meta">
+              <span class="eyebrow">Websites &amp; Portfolios</span>
+              <span class="tag tag--live">Live Demo Verified</span>
+            </div>
+            <h1 class="project-hero__title">Portfolio Website (My-Profile)</h1>
+            <p class="project-hero__lead">Prince Patel's primary zero-build developer portfolio hosted on GitHub Pages — combining a 16-theme CSS token design system, JSON-driven content architecture, live Supabase KeyDrift rankings, interactive PDF credential viewer, and structured technical SEO.</p>
+            <div class="project-hero__meta">
+              <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">JSON CMS</span>
+            <span class="tag">Structured Data / SEO</span>
+            </div>
+            <div class="project-hero__actions">
+              <a href="https://prince-patel-tech.github.io/My-Profile/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Open Live Demo ↗</a>
+              <a href="https://github.com/prince-patel-tech/My-Profile" target="_blank" rel="noopener noreferrer" class="btn">View GitHub Source ↗</a>
+              
+              <a href="../index.html" class="btn btn--ghost">&larr; Back to Portfolio</a>
+            </div>
+          </div>
+
+          <figure class="project-hero__figure">
+            <img src="../assets/images/og-preview.png" alt="Open Graph preview of Prince Patel's Technical Editorial portfolio website" width="960" height="600" loading="eager">
+            <figcaption>Portfolio Website (My-Profile) · Live Demo Verified</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container project-detail-grid">
+        <article class="project-article">
+          <h2>Project Overview</h2>
+          <p>Designed as an honest, fast, maintainable personal website with zero exposed API keys and zero heavy frontend framework bloat. Every project, poster, and certificate traces back to a real GitHub repository or verified original PDF document.</p>
+
+          <h2>Problem Being Solved</h2>
+          <p>Early drafts suffered from broken GitHub links, missing PDF routes, unverified placeholder claims, and heavy background scripts that slowed mobile rendering and weakened search crawlability.</p>
+
+          <h2>Key Features</h2>
+          <ul>
+            <li>16 genuinely distinct visual themes powered purely by CSS custom properties (tokens.css) plus High Contrast mode.</li>
+            <li>Single-source-of-truth JSON content system (content/*.json) paired with crawlable static HTML fallbacks.</li>
+            <li>Read-only live Supabase leaderboard preview connected to KeyDrift.</li>
+            <li>Lazy-loaded interactive PDF viewer for original certificates, marksheets, and resume.</li>
+            <li>Dedicated technical SEO architecture: WebSite + Person JSON-LD, individual project detail pages, sitemap.xml, robots.txt, and verified social cross-links.</li>
+          </ul>
+
+          <h2>Development Process &amp; Technical Notes</h2>
+          <p>Audited every asset, PDF, and live demo URL individually before rebuilding with modular vanilla ES6 scripts and progressive enhancement. Added static SSR-style HTML content, canonical metadata, valid JSON-LD graphs, and individual crawlable project pages for search visibility.</p>
+        </article>
+
+        <aside aria-label="Project metadata">
+          <div class="panel project-meta-card">
+            <div class="mono-label" style="margin-bottom:0.9rem;">Project Metadata</div>
+            <ul class="project-meta-list">
+              <li>
+                <span class="project-meta-list__label">Creator</span>
+                <span class="project-meta-list__val"><a href="../index.html">Prince Patel</a> (Prince Patel Tech)</span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Category</span>
+                <span class="project-meta-list__val">Websites &amp; Portfolios</span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Status</span>
+                <span class="project-meta-list__val">Live Demo Verified</span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Timeline (GitHub)</span>
+                <span class="project-meta-list__val">Created Oct 16, 2026 · Updated Dec 27, 2026</span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Live Demo</span>
+                <span class="project-meta-list__val"><a href="https://prince-patel-tech.github.io/My-Profile/" target="_blank" rel="noopener noreferrer">https://prince-patel-tech.github.io/My-Profile/</a></span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">GitHub Repository</span>
+                <span class="project-meta-list__val"><a href="https://github.com/prince-patel-tech/My-Profile" target="_blank" rel="noopener noreferrer">https://github.com/prince-patel-tech/My-Profile</a></span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Technologies Used</span>
+                <span class="project-meta-list__val">HTML5, CSS3, JavaScript, JSON CMS, Structured Data / SEO</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Explore More Work</span>
+        <h2 class="section-title" style="font-size:clamp(1.45rem,2.6vw,2rem);">Related Projects by <em>Prince Patel</em></h2>
+        <div class="related-grid">
+          <a href="keydrift.html" class="panel related-card">
+            <span class="mono-label">Games &amp; Interactive</span>
+            <h3>KeyDrift — Typing Racing Game (PWA)</h3>
+            <p>KeyDrift is an installable PWA typing racing game by Prince Patel featuring 10 themes, Font Studio, Indian Exam Mode, Weak Keys recovery, and a Supabase global leaderboard.</p>
+          </a>
+          <a href="focusflow.html" class="panel related-card">
+            <span class="mono-label">Web Apps &amp; Tools</span>
+            <h3>FocusFlow — Smart Pomodoro Study Planner</h3>
+            <p>FocusFlow is an offline-ready, local-first PWA Pomodoro timer and study task manager built by Prince Patel using IndexedDB, List and Kanban views, analytics charts, and CSV export.</p>
+          </a>
+          <a href="matrix-calculator.html" class="panel related-card">
+            <span class="mono-label">Web Apps &amp; Tools</span>
+            <h3>Pro Matrix Calculator</h3>
+            <p>Responsive browser-based Pro Matrix Calculator by Prince Patel supporting multi-dimensional matrix addition, multiplication, determinant, transpose, and PWA installation.</p>
+          </a>
+        </div>
+        <div style="margin-top:1.75rem;">
+          <a href="../index.html" class="btn btn--primary">&larr; Return to Prince Patel's Official Portfolio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display:flex; align-items:center; gap:0.7rem; margin-bottom:0.85rem;">
+            <span class="brand__mark" aria-hidden="true" style="background:var(--footer-ink); color:var(--footer-bg); border-color:var(--footer-border);">PP</span>
+            <strong style="font-family:var(--font-heading); font-size:1.1rem;">Prince Patel</strong>
+          </div>
+          <p style="margin:0 0 0.8rem; max-width:44ch; font-size:0.88rem; color:var(--footer-muted);">
+            Web Developer | Digital Solutions | BCA Student — building practical web applications, interactive digital tools, typing platforms, and Excel solutions.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Portfolio</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">Homepage</a></li>
+            <li><a href="../index.html#projects">All Projects</a></li>
+            <li><a href="../index.html#services">Services &amp; Skills</a></li>
+            <li><a href="../index.html#contact">Contact Prince</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="https://github.com/prince-patel-tech" target="_blank" rel="noopener noreferrer">GitHub (@prince-patel-tech) ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/prince-patel-tech" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+            <li><a href="https://www.instagram.com/i_t_s__official__prince" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Prince Patel · Uttar Pradesh, India.</span>
+        <span>Prince Patel Tech · Official Portfolio</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

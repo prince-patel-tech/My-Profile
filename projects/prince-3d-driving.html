@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="editorial-ink">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prince 3D Driving Game | Prince Patel</title>
+  <meta name="description" content="Browser-based 3D car racing and driving game by Prince Patel built with Three.js, HTML5 Canvas, and an offline zero-CDN highway fallback sharing LocalStorage progress.">
+  <meta name="author" content="Prince Patel">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#F6F3EC">
+  <link rel="canonical" href="https://prince-patel-tech.github.io/My-Profile/projects/prince-3d-driving.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Prince Patel">
+  <meta property="og:title" content="Prince 3D Driving Game | Prince Patel">
+  <meta property="og:description" content="Browser-based 3D car racing and driving game by Prince Patel built with Three.js, HTML5 Canvas, and an offline zero-CDN highway fallback sharing LocalStorage progress.">
+  <meta property="og:url" content="https://prince-patel-tech.github.io/My-Profile/projects/prince-3d-driving.html">
+  <meta property="og:image" content="https://prince-patel-tech.github.io/My-Profile/assets/images/projects/car-racing-3d.webp">
+  <meta property="og:image:alt" content="Screenshot of Prince 3D Driving browser game built with Three.js by Prince Patel">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prince 3D Driving Game | Prince Patel">
+  <meta name="twitter:description" content="Browser-based 3D car racing and driving game by Prince Patel built with Three.js, HTML5 Canvas, and an offline zero-CDN highway fallback sharing LocalStorage progress.">
+  <meta name="twitter:image" content="https://prince-patel-tech.github.io/My-Profile/assets/images/projects/car-racing-3d.webp">
+
+  <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "Prince Patel",
+                                                   "item":  "https://prince-patel-tech.github.io/My-Profile/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Projects",
+                                                   "item":  "https://prince-patel-tech.github.io/My-Profile/#projects"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  3,
+                                                   "name":  "Prince 3D Driving (Car Racing Game)",
+                                                   "item":  "https://prince-patel-tech.github.io/My-Profile/projects/prince-3d-driving.html"
+                                               }
+                                           ]
+                   },
+                   {
+                       "@type":  "SoftwareSourceCode",
+                       "name":  "Prince 3D Driving (Car Racing Game)",
+                       "description":  "Browser-based 3D car racing and driving game by Prince Patel built with Three.js, HTML5 Canvas, and an offline zero-CDN highway fallback sharing LocalStorage progress.",
+                       "url":  "https://prince-patel-tech.github.io/My-Profile/projects/prince-3d-driving.html",
+                       "codeRepository":  "https://github.com/prince-patel-tech/Car-Racing-Game-2",
+                       "programmingLanguage":  "JavaScript, Three.js, HTML5 Canvas, LocalStorage",
+                       "dateCreated":  "2026-11-02",
+                       "dateModified":  "2026-12-22",
+                       "author":  {
+                                      "@id":  "https://prince-patel-tech.github.io/My-Profile/#person",
+                                      "@type":  "Person",
+                                      "name":  "Prince Patel",
+                                      "url":  "https://prince-patel-tech.github.io/My-Profile/"
+                                  },
+                       "image":  "https://prince-patel-tech.github.io/My-Profile/assets/images/projects/car-racing-3d.webp"
+                   }
+               ]
+}
+  </script>
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('prince_portfolio_theme_v2');
+        if (saved) document.documentElement.setAttribute('data-theme', saved);
+        if (localStorage.getItem('prince_portfolio_high_contrast') === '1') {
+          document.documentElement.classList.add('high-contrast');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/project-page.css">
+</head>
+<body>
+  <a href="#main-content" class="sr-only skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <a href="../index.html" class="brand" aria-label="Prince Patel — Official Portfolio">
+        <span class="brand__mark" aria-hidden="true">PP</span>
+        <span class="brand__text">Prince Patel</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Project page navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#services">Services</a>
+        <a href="../index.html#projects" class="is-active">Projects</a>
+        <a href="../index.html#keydrift">KeyDrift Top 10</a>
+        <a href="../index.html#certifications">Certificates</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="../index.html#projects" class="btn btn--sm">&larr; All Projects</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Prince Patel</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Prince 3D Driving (Car Racing Game)</span>
+        </nav>
+
+        <div class="project-hero__grid">
+          <div>
+            <div class="project-hero__meta">
+              <span class="eyebrow">Games &amp; Interactive</span>
+              <span class="tag tag--live">Live Demo Verified</span>
+            </div>
+            <h1 class="project-hero__title">Prince 3D Driving (Car Racing Game)</h1>
+            <p class="project-hero__lead">A browser-based 3D driving and car racing game built with Three.js, paired with a single-file offline zero-CDN highway edition that shares saved coins and unlocks.</p>
+            <div class="project-hero__meta">
+              <span class="tag">JavaScript</span>
+            <span class="tag">Three.js</span>
+            <span class="tag">HTML5 Canvas</span>
+            <span class="tag">LocalStorage</span>
+            </div>
+            <div class="project-hero__actions">
+              <a href="https://prince-patel-tech.github.io/Car-Racing-Game-2/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Open Live Demo ↗</a>
+              <a href="https://github.com/prince-patel-tech/Car-Racing-Game-2" target="_blank" rel="noopener noreferrer" class="btn">View GitHub Source ↗</a>
+              
+              <a href="../index.html" class="btn btn--ghost">&larr; Back to Portfolio</a>
+            </div>
+          </div>
+
+          <figure class="project-hero__figure">
+            <img src="../assets/images/projects/car-racing-3d.webp" alt="Screenshot of Prince 3D Driving browser game built with Three.js by Prince Patel" width="960" height="600" loading="eager">
+            <figcaption>Prince 3D Driving (Car Racing Game) · Live Demo Verified</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container project-detail-grid">
+        <article class="project-article">
+          <h2>Project Overview</h2>
+          <p>Prince 3D Driving (repository: Car-Racing-Game-2) evolved from an earlier prototype (Car-Racing-) into a smoother, more resilient browser game. It lets players drive directly inside desktop or mobile browsers without app-store downloads.</p>
+
+          <h2>Problem Being Solved</h2>
+          <p>WebGL browser games often break entirely on unreliable internet connections or slow mobile networks when external CDN scripts fail to load.</p>
+
+          <h2>Key Features</h2>
+          <ul>
+            <li>Real-time 3D driving scene rendered in the browser using Three.js.</li>
+            <li>Dedicated offline zero-CDN fallback highway edition (prince-drive.html) for low-connectivity play.</li>
+            <li>Shared LocalStorage persistence keeping earned coins and unlocks consistent across editions.</li>
+            <li>Direct GitHub Pages deployment with zero backend servers required.</li>
+          </ul>
+
+          <h2>Development Process &amp; Technical Notes</h2>
+          <p>Iterated from the earlier November 2026 Car-Racing- repository to improve playability and add offline resilience. Separated the Three.js WebGL path from a self-contained fallback while unifying saved player state keys in LocalStorage.</p>
+        </article>
+
+        <aside aria-label="Project metadata">
+          <div class="panel project-meta-card">
+            <div class="mono-label" style="margin-bottom:0.9rem;">Project Metadata</div>
+            <ul class="project-meta-list">
+              <li>
+                <span class="project-meta-list__label">Creator</span>
+                <span class="project-meta-list__val"><a href="../index.html">Prince Patel</a> (Prince Patel Tech)</span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Category</span>
+                <span class="project-meta-list__val">Games &amp; Interactive</span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Status</span>
+                <span class="project-meta-list__val">Live Demo Verified</span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Timeline (GitHub)</span>
+                <span class="project-meta-list__val">Nov 2, 2026 (v1) – Dec 22, 2026 (v2)</span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Live Demo</span>
+                <span class="project-meta-list__val"><a href="https://prince-patel-tech.github.io/Car-Racing-Game-2/" target="_blank" rel="noopener noreferrer">https://prince-patel-tech.github.io/Car-Racing-Game-2/</a></span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">GitHub Repository</span>
+                <span class="project-meta-list__val"><a href="https://github.com/prince-patel-tech/Car-Racing-Game-2" target="_blank" rel="noopener noreferrer">https://github.com/prince-patel-tech/Car-Racing-Game-2</a></span>
+              </li>
+              <li>
+                <span class="project-meta-list__label">Technologies Used</span>
+                <span class="project-meta-list__val">JavaScript, Three.js, HTML5 Canvas, LocalStorage</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Explore More Work</span>
+        <h2 class="section-title" style="font-size:clamp(1.45rem,2.6vw,2rem);">Related Projects by <em>Prince Patel</em></h2>
+        <div class="related-grid">
+          <a href="keydrift.html" class="panel related-card">
+            <span class="mono-label">Games &amp; Interactive</span>
+            <h3>KeyDrift — Typing Racing Game (PWA)</h3>
+            <p>KeyDrift is an installable PWA typing racing game by Prince Patel featuring 10 themes, Font Studio, Indian Exam Mode, Weak Keys recovery, and a Supabase global leaderboard.</p>
+          </a>
+          <a href="chai-catcher.html" class="panel related-card">
+            <span class="mono-label">Games &amp; Interactive</span>
+            <h3>Chai Catcher: Desi Dash</h3>
+            <p>Chai Catcher: Desi Dash is a dependency-free HTML5 Canvas arcade browser game with an Indian street-chai theme, PWA support, and endless survival mode by Prince Patel.</p>
+          </a>
+          <a href="snackverse.html" class="panel related-card">
+            <span class="mono-label">Games &amp; Interactive</span>
+            <h3>Prince's SnackVerse</h3>
+            <p>Prince's SnackVerse is a Next.js Pages Router game with Claymorphism UI, Supabase authentication, PostgreSQL player data, and Vercel deployment by Prince Patel.</p>
+          </a>
+        </div>
+        <div style="margin-top:1.75rem;">
+          <a href="../index.html" class="btn btn--primary">&larr; Return to Prince Patel's Official Portfolio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display:flex; align-items:center; gap:0.7rem; margin-bottom:0.85rem;">
+            <span class="brand__mark" aria-hidden="true" style="background:var(--footer-ink); color:var(--footer-bg); border-color:var(--footer-border);">PP</span>
+            <strong style="font-family:var(--font-heading); font-size:1.1rem;">Prince Patel</strong>
+          </div>
+          <p style="margin:0 0 0.8rem; max-width:44ch; font-size:0.88rem; color:var(--footer-muted);">
+            Web Developer | Digital Solutions | BCA Student — building practical web applications, interactive digital tools, typing platforms, and Excel solutions.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Portfolio</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">Homepage</a></li>
+            <li><a href="../index.html#projects">All Projects</a></li>
+            <li><a href="../index.html#services">Services &amp; Skills</a></li>
+            <li><a href="../index.html#contact">Contact Prince</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="https://github.com/prince-patel-tech" target="_blank" rel="noopener noreferrer">GitHub (@prince-patel-tech) ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/prince-patel-tech" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+            <li><a href="https://www.instagram.com/i_t_s__official__prince" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Prince Patel · Uttar Pradesh, India.</span>
+        <span>Prince Patel Tech · Official Portfolio</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
