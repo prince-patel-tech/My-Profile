@@ -34,43 +34,49 @@
     "transcript": "Meet Prince Patel, a software and web developer from Uttar Pradesh, India. He enjoys turning practical problems into useful digital products — from interactive web applications and calculators to typing games, productivity tools, and custom business websites. Alongside development, he brings hands-on experience in Zoho CRM support, Excel workflows, customer coordination, and everyday computer troubleshooting from his role at QP Pharma Limited. Explore his projects, verified certificates, and learning journey, or connect with him directly to discuss your next digital project."
   },
   "about": {
-    "title": "Turning practical problems into clean, dependable digital tools.",
+    "title": "Curiosity-driven problem solver building clean, practical digital tools.",
     "paragraphs": [
-      "I’m Prince Patel, a Software & Web Developer and current BCA student based in Uttar Pradesh, India. I focus on building practical digital products — responsive business websites, interactive calculators, typing games, study planners, and organized spreadsheet workflows.",
-      "Before expanding into full freelance web development, I worked as a CRM Support Executive at QP Pharma Limited (March 2025 – January 2026). That role sharpened my real-world experience with Zoho CRM workflows, customer communication, order tracking, invoice and quotation coordination, and logistics operations.",
-      "I care about clear code, accessible interfaces, fast static deployments with minimal hosting overhead, and honest technical communication."
+      "I’m Prince Patel — a technology enthusiast, practical problem solver, creative learner, and aspiring technology professional based in Uttar Pradesh, India. What drives me most is understanding how things work, finding what slows them down, and building dependable solutions that genuinely help people.",
+      "I enjoy learning independently through experimentation and hands-on work: developing responsive websites and digital utilities, organizing Excel workflows, exploring modern web technologies, and troubleshooting everyday computer hardware and software issues. Across 18 public GitHub repositories, I put ideas into practice through projects like KeyDrift, FocusFlow, calculators, and browser games.",
+      "Alongside independent building and my ongoing BCA journey, I worked as a CRM Support Executive at QP Pharma Limited (March 2025 – January 2026). That role strengthened my real-world skills in Zoho CRM workflows, customer communication, order tracking, invoice and quotation coordination, and structured problem solving."
     ],
     "highlights": [
       {
-        "label": "Current Status",
-        "value": "BCA Student & Developer"
+        "label": "Current Focus",
+        "value": "BCA & Practical Tech"
       },
       {
         "label": "Industry Experience",
-        "value": "CRM Support Executive (11 mo)"
+        "value": "CRM Support Executive (11 mo)",
+        "countTarget": 11,
+        "countSuffix": " mo"
       },
       {
         "label": "Problem Solving",
-        "value": "200+ C problems (self-reported)"
+        "value": "200+ C problems (self-reported)",
+        "countTarget": 200,
+        "countSuffix": "+ C"
       },
       {
         "label": "Open Source",
-        "value": "18 public GitHub repos"
+        "value": "18 public GitHub repos",
+        "countTarget": 18,
+        "countSuffix": " repos"
       }
     ],
     "selfReportedNote": "Note: The 200+ C programming problems figure is a self-reported practice milestone rather than an externally badged certification.",
     "whyWorkWithMe": [
       {
+        "title": "Practical problem-solving mindset",
+        "text": "I focus on understanding the real issue first — whether it is a broken PC setup, a messy spreadsheet, or a website workflow — and solving it cleanly without unnecessary complexity."
+      },
+      {
         "title": "Low-overhead, maintainable web engineering",
         "text": "Clean HTML, CSS, and JavaScript sites built to deploy reliably on static hosting like GitHub Pages or Vercel with zero bloated plugin stacks."
       },
       {
-        "title": "Interactive utilities, not just static pages",
-        "text": "Hands-on experience building calculators, matrix engines, Pomodoro planners, typing platforms, and responsive browser games."
-      },
-      {
         "title": "Real customer & CRM operations background",
-        "text": "Experience handling client queries, order records, quotations, and Zoho CRM pipelines translates directly into practical business websites."
+        "text": "Experience handling client queries, order records, quotations, and Zoho CRM pipelines translates directly into practical business websites and digital support."
       }
     ]
   },
@@ -104,9 +110,9 @@
     {
       "period": "Ongoing",
       "role": "Bachelor of Computer Applications (BCA)",
-      "org": "Current Student",
+      "org": "Current Learning Journey",
       "location": "India",
-      "summary": "Studying computer applications fundamentals including C programming, data structures, computer systems, and web technologies."
+      "summary": "Transitioning curiosity into structured computer applications knowledge — studying C programming, computer systems, web development, digital tools, and practical problem solving."
     },
     {
       "period": "2024 – 2026",
@@ -114,6 +120,13 @@
       "org": "CBSE & Rama Technical Institute",
       "location": "Uttar Pradesh, India",
       "summary": "Completed ADCA (Nov 2023 – Oct 2024, Grade A+, 788/900 — 87.56%) covering Fundamentals of Computer, Windows, MS Office, Internet, Tally, D.T.P, and C/C++."
+    },
+    {
+      "period": "Earlier Interest",
+      "role": "Foundations in Biology & Growing Tech Curiosity",
+      "org": "Academic Transition",
+      "location": "India",
+      "summary": "Started with an academic interest in Biology, developing observation and analytical habits before gradually pivoting toward computers, hands-on troubleshooting, and building digital solutions."
     }
   ],
   "services": [

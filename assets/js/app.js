@@ -60,12 +60,17 @@
 
     const factStrip = document.getElementById('aboutFacts');
     if (factStrip && Array.isArray(profile.about?.highlights)) {
-      factStrip.innerHTML = profile.about.highlights.map(h => `
-        <div class="fact-cell">
-          <div class="fact-cell__label">${P.esc(h.label)}</div>
-          <div class="fact-cell__val">${P.esc(h.value)}</div>
-        </div>
-      `).join('');
+      factStrip.innerHTML = profile.about.highlights.map(h => {
+        const countAttr = Number.isFinite(Number(h.countTarget))
+          ? ` data-count-target="${P.esc(h.countTarget)}" data-count-suffix="${P.esc(h.countSuffix || '')}"`
+          : '';
+        return `
+          <div class="fact-cell has-spotlight">
+            <div class="fact-cell__label">${P.esc(h.label)}</div>
+            <div class="fact-cell__val"${countAttr}>${P.esc(h.value)}</div>
+          </div>
+        `;
+      }).join('');
     }
 
     const whyList = document.getElementById('whyWorkList');
@@ -223,6 +228,7 @@
     P.themes.init();
     P.pdfViewer.init();
     initNavigation();
+    P.enhancements?.init();
 
     try {
       const data = await P.loadAllContent();
@@ -234,6 +240,7 @@
       P.blogAi.init(data.blog, data.profile);
       P.certificates.init(data.certificates);
       P.contact.init(data.socials, data.profile.services);
+      P.enhancements?.refreshCounters();
     } catch (err) {
       console.error('Portfolio content load error:', err);
       const note = document.getElementById('localServerNote');

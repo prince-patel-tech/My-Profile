@@ -1,0 +1,762 @@
+/* ==========================================================================
+   Prince Patel Portfolio — Premium Enhancement Layer
+   Strict Design Preservation: reads 100% from existing CSS tokens (all 16 themes).
+   GPU-only 60 FPS animations, desktop fine-pointer cursor, full reduced-motion a11y.
+   ========================================================================== */
+
+/* ── 1. Hairline Scroll Progress Rule ── */
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: transparent;
+  pointer-events: none;
+  overflow: hidden;
+}
+.scroll-progress__bar {
+  width: 100%;
+  height: 100%;
+  background: var(--accent);
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+/* ── 2. Theme-Matched Custom Cursor (Desktop Fine Pointer Only) ── */
+.custom-cursor-dot,
+.custom-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 2400;
+  opacity: 0;
+  transform: translate3d(-100px, -100px, 0);
+  will-change: transform, opacity;
+}
+.custom-cursor-dot {
+  width: 7px;
+  height: 7px;
+  margin-left: -3.5px;
+  margin-top: -3.5px;
+  border-radius: 50%;
+  background: var(--accent);
+  transition: opacity 0.22s ease, width 0.2s ease, height 0.2s ease, background-color 0.2s ease;
+}
+.custom-cursor-ring {
+  width: 34px;
+  height: 34px;
+  margin-left: -17px;
+  margin-top: -17px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-strong);
+  background: transparent;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+  transition:
+    opacity 0.22s ease,
+    width 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    margin 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+html.has-custom-cursor .custom-cursor-dot.is-active,
+html.has-custom-cursor .custom-cursor-ring.is-active {
+  opacity: 1;
+}
+html.has-custom-cursor .custom-cursor-ring.is-hover {
+  width: 48px;
+  height: 48px;
+  margin-left: -24px;
+  margin-top: -24px;
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+html.has-custom-cursor .custom-cursor-ring.is-media {
+  width: 60px;
+  height: 60px;
+  margin-left: -30px;
+  margin-top: -30px;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+html.has-custom-cursor .custom-cursor-dot.is-media {
+  opacity: 0 !important;
+}
+html.has-custom-cursor .custom-cursor-ring.is-down {
+  width: 28px;
+  height: 28px;
+  margin-left: -14px;
+  margin-top: -14px;
+}
+@media (hover: none), (pointer: coarse) {
+  .custom-cursor-dot,
+  .custom-cursor-ring { display: none !important; }
+}
+
+/* ── 3. Subtle Ambient Hero Drift + Crisp Load Transitions ── */
+.hero {
+  overflow-x: clip;
+}
+.hero-ambient {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+.hero-ambient::before {
+  content: "";
+  position: absolute;
+  top: -20%;
+  right: -8%;
+  width: min(56vw, 680px);
+  height: min(56vw, 680px);
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-soft) 0%, transparent 68%);
+  opacity: 0.78;
+  animation: ambientDrift 16s ease-in-out infinite alternate;
+  will-change: transform;
+}
+.hero > .container {
+  position: relative;
+  z-index: 1;
+}
+@keyframes ambientDrift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(-32px, 24px, 0) scale(1.06); }
+}
+body.is-tab-hidden .hero-ambient::before {
+  animation-play-state: paused;
+}
+
+.hero-rise {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  animation: heroRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: var(--d, 120ms);
+}
+@keyframes heroRise {
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Subtle interactive sheen & click ripple on primary/accent buttons */
+.btn {
+  position: relative;
+  overflow: hidden;
+}
+.btn-ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.16;
+  transform: scale(0);
+  pointer-events: none;
+  animation: btnRipple 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes btnRipple {
+  to { transform: scale(2.8); opacity: 0; }
+}
+
+/* Magnetic brand mark micro-polish */
+.brand__mark {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease;
+}
+.brand:hover .brand__mark {
+  transform: rotate(-4deg) scale(1.05);
+  border-color: var(--accent);
+}
+.nav-desktop a {
+  position: relative;
+}
+.nav-desktop a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1.5px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-desktop a:hover,
+.nav-desktop a.is-active {
+  border-bottom-color: transparent;
+}
+.nav-desktop a:hover::after,
+.nav-desktop a.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Gentle 3D tilt wrapper for illustrated workstation */
+.character-frame {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+  transform-style: preserve-3d;
+}
+
+/* Subtle cursor-following card spotlight (works on every theme!) */
+.has-spotlight {
+  position: relative;
+  overflow: hidden;
+}
+.has-spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    360px circle at var(--mx, 50%) var(--my, 50%),
+    var(--accent-soft),
+    transparent 65%
+  );
+  transition: opacity 0.28s ease;
+  z-index: 0;
+}
+.has-spotlight > * {
+  position: relative;
+  z-index: 1;
+}
+@media (hover: hover) and (pointer: fine) {
+  .has-spotlight:hover::before { opacity: 1; }
+}
+
+/* Staggered reveal child helper */
+.reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition: opacity 0.5s ease, transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--stagger, 0ms);
+}
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Animated branding signature tagline */
+.brand-motto {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--accent);
+}
+.brand-motto::before {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: var(--accent);
+  opacity: 0.7;
+}
+
+/* Enhanced Profile Signature Card */
+.profile-essence {
+  margin-top: 1.25rem;
+  padding: 1rem 1.2rem;
+  border: var(--border-w) solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+}
+.profile-essence__quote {
+  margin: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.18rem;
+  color: var(--ink);
+  line-height: 1.3;
+}
+.profile-essence__sign {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+/* Enhanced Timeline Vertical Spine */
+.timeline--enhanced {
+  border-top: 0;
+  position: relative;
+  padding-left: 1.35rem;
+}
+.timeline--enhanced::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.65rem;
+  bottom: 0.65rem;
+  width: 1.5px;
+  background: var(--border);
+}
+.timeline--enhanced .timeline__item {
+  position: relative;
+  padding: 1.15rem 0;
+}
+.timeline--enhanced .timeline__item::before {
+  content: "";
+  position: absolute;
+  left: -1.35rem;
+  top: 1.48rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+.timeline--enhanced .timeline__item:hover::before {
+  background: var(--accent);
+  transform: scale(1.22);
+}
+
+/* Education transition callout inside timeline */
+.edu-transition-bar {
+  margin-bottom: 1.15rem;
+  padding: 0.85rem 1rem;
+  background: var(--accent-soft);
+  border: 1px solid transparent;
+  border-left: 2.5px solid var(--accent);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink);
+}
+.edu-transition-bar__arrow {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ── 4. MY STORY ("From Curiosity to Technology") ── */
+.story-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: start;
+}
+@media (min-width: 940px) {
+  .story-layout {
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+  }
+}
+.story-prose p {
+  margin: 0 0 1.1rem;
+  color: var(--ink-secondary);
+  font-size: 1.02rem;
+  line-height: 1.76;
+}
+.story-prose p:first-child {
+  font-family: var(--font-display);
+  font-size: clamp(1.32rem, 2.3vw, 1.62rem);
+  line-height: 1.42;
+  color: var(--ink);
+}
+.story-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.story-chapters {
+  display: grid;
+  gap: 0.65rem;
+}
+.story-chapter {
+  width: 100%;
+  text-align: left;
+  padding: 1rem 1.15rem;
+  border: var(--border-w) solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 0.85rem;
+  align-items: start;
+  transition: border-color 0.22s ease, background-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+}
+.story-chapter:hover {
+  border-color: var(--border-strong);
+  transform: translateX(3px);
+}
+.story-chapter[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-hover);
+}
+.story-chapter__num {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+}
+.story-chapter[aria-pressed="true"] .story-chapter__num {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.story-chapter__title {
+  font-family: var(--font-heading);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+.story-chapter__sub {
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+  margin: 0.28rem 0 0;
+  line-height: 1.5;
+}
+.story-chapter-detail {
+  margin-top: 0.95rem;
+  padding: 1.15rem 1.25rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  line-height: 1.66;
+}
+.story-chapter-detail strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
+/* ── 5. Interactive Practical Skills ("MY SKILLS & WHAT I CAN DO") ── */
+.skills-showcase-wrap {
+  margin-top: 3.75rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--border);
+}
+.skills-filter-bar {
+  margin-bottom: 1.35rem;
+}
+.skills-cat-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+@media (min-width: 780px) {
+  .skills-cat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.skill-cat-card {
+  padding: 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+.skill-cat-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+}
+.skill-cat-card__head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+.skill-cat-card__icon {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.skill-cat-card__code {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+}
+.skill-cat-card__title {
+  margin: 0.12rem 0 0;
+  font-family: var(--font-heading);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.skill-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.skill-chip {
+  padding: 0.42rem 0.72rem;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.16s ease;
+}
+.skill-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-1px);
+}
+.skill-chip[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.skill-cat-card__note {
+  margin: auto 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+.skill-inspector {
+  margin-top: 1.15rem;
+  padding: 0.95rem 1.2rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1.2rem;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+.skill-inspector strong {
+  color: var(--ink);
+  font-family: var(--font-heading);
+}
+.skill-meter-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.skill-meter-dots {
+  display: inline-flex;
+  gap: 3px;
+}
+.skill-meter-dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--border);
+  display: inline-block;
+}
+.skill-meter-dots i.is-on {
+  background: var(--accent);
+}
+
+/* ── 6. Collaboration CTA Band ("HAVE AN IDEA? LET'S BUILD IT.") ── */
+.collab-cta {
+  margin-top: 2.75rem;
+  padding: clamp(1.75rem, 3.8vw, 2.85rem);
+  border: var(--border-w) solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem 2.25rem;
+  align-items: center;
+}
+@media (min-width: 900px) {
+  .collab-cta {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  }
+}
+.collab-cta__title {
+  margin: 0.55rem 0 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 3.2vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  color: var(--ink);
+}
+.collab-cta__title em {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
+}
+.collab-cta__desc {
+  margin: 0.75rem 0 0;
+  font-size: 0.98rem;
+  color: var(--ink-secondary);
+  line-height: 1.64;
+  max-width: 56ch;
+}
+.collab-cta__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+@media (max-width: 480px) {
+  .collab-cta__actions {
+    grid-template-columns: 1fr;
+  }
+}
+.collab-cta__actions .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+/* ── 7. Contact Topic Chips + Copy Email Utility ── */
+.topic-chips-wrap {
+  margin-bottom: 1.15rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+.topic-chips-label {
+  display: block;
+  margin-bottom: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+.topic-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+.topic-chip {
+  padding: 0.42rem 0.76rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+.topic-chip:hover {
+  border-color: var(--accent);
+  color: var(--ink);
+}
+.topic-chip[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+.copy-email-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding: 0.78rem 1rem;
+}
+.copy-email-row span {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-secondary);
+}
+
+/* ── 8. Subtle Prince Signature Flourish ── */
+.prince-signature-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.5rem;
+  padding: 1.25rem 0 1.65rem;
+  border-bottom: 1px solid var(--footer-border);
+  margin-bottom: 1.75rem;
+}
+.prince-signature-svg {
+  width: 148px;
+  height: 36px;
+  color: var(--accent);
+}
+.prince-signature-svg path {
+  stroke-dasharray: 280;
+  stroke-dashoffset: 280;
+  transition: stroke-dashoffset 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.site-footer.is-sig-visible .prince-signature-svg path {
+  stroke-dashoffset: 0;
+}
+.footer-tagline-line {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--footer-ink);
+  letter-spacing: 0.01em;
+}
+
+/* ── 9. Reduced Motion Override ── */
+@media (prefers-reduced-motion: reduce) {
+  .custom-cursor-dot,
+  .custom-cursor-ring,
+  .scroll-progress { display: none !important; }
+  .hero-ambient::before { animation: none !important; }
+  .hero-rise,
+  .reveal-item { opacity: 1 !important; transform: none !important; }
+  .prince-signature-svg path { stroke-dashoffset: 0 !important; }
+}

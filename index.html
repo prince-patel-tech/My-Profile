@@ -78,7 +78,9 @@
           "Python",
           "Microsoft Excel",
           "Zoho CRM",
-          "Data Analytics"
+          "Data Analytics",
+          "Computer Troubleshooting",
+          "PC Setup and Configuration"
         ]
       }
     ]
@@ -106,6 +108,7 @@
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/styles.css">
   <link rel="stylesheet" href="assets/css/project-page.css">
+  <link rel="stylesheet" href="assets/css/enhancements.css">
 </head>
 <body>
   <a href="#main-content" class="sr-only skip-link">Skip to main content</a>
@@ -126,13 +129,14 @@
 
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="#about">About</a>
-        <a href="#services">Services</a>
+        <a href="#story">Story</a>
+        <a href="#services">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#keydrift">KeyDrift Top 10</a>
+        <a href="#keydrift">KeyDrift</a>
         <a href="#themes">Themes</a>
         <a href="#posters">Posters</a>
         <a href="#blog">Notes</a>
-        <a href="#certifications">Certificates</a>
+        <a href="#certifications">Certs</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -143,19 +147,21 @@
         <button type="button" id="menuToggle" class="btn btn--sm menu-toggle" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
       </div>
     </div>
+    <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scrollProgressBar"></div></div>
 
     <div id="mobileDrawer" class="mobile-drawer" hidden>
       <nav aria-label="Mobile navigation">
         <div class="mobile-drawer__grid">
-          <a href="#about" class="mobile-drawer__link">01 · About</a>
-          <a href="#services" class="mobile-drawer__link">02 · Services &amp; Skills</a>
-          <a href="#projects" class="mobile-drawer__link">03 · Projects</a>
-          <a href="#keydrift" class="mobile-drawer__link">04 · KeyDrift Top 10</a>
-          <a href="#themes" class="mobile-drawer__link">05 · 16 Themes</a>
-          <a href="#posters" class="mobile-drawer__link">06 · Posters</a>
-          <a href="#blog" class="mobile-drawer__link">07 · Notes &amp; AI</a>
-          <a href="#certifications" class="mobile-drawer__link">08 · Certificates</a>
-          <a href="#contact" class="mobile-drawer__link">09 · Contact</a>
+          <a href="#about" class="mobile-drawer__link">01 · Profile</a>
+          <a href="#story" class="mobile-drawer__link">02 · My Story</a>
+          <a href="#services" class="mobile-drawer__link">03 · Services &amp; Skills</a>
+          <a href="#projects" class="mobile-drawer__link">04 · Projects</a>
+          <a href="#keydrift" class="mobile-drawer__link">05 · KeyDrift Top 10</a>
+          <a href="#themes" class="mobile-drawer__link">06 · 16 Themes</a>
+          <a href="#posters" class="mobile-drawer__link">07 · Posters</a>
+          <a href="#blog" class="mobile-drawer__link">08 · Notes &amp; AI</a>
+          <a href="#certifications" class="mobile-drawer__link">09 · Certificates</a>
+          <a href="#contact" class="mobile-drawer__link">10 · Contact</a>
           <button type="button" class="mobile-drawer__link" data-open-resume style="text-align:left; cursor:pointer;">Resume (PDF)</button>
         </div>
       </nav>
@@ -167,11 +173,12 @@
     <!-- HERO SECTION                                                         -->
     <!-- ==================================================================== -->
     <section id="hero" class="hero" aria-label="Introduction">
+      <div class="hero-ambient" aria-hidden="true"></div>
       <div class="container">
         <div class="hero__grid">
           <div>
-            <div class="hero__meta-row">
-              <span class="eyebrow">Web Developer &middot; Digital Solutions &middot; BCA Student</span>
+            <div class="hero__meta-row hero-rise" style="--d:40ms;">
+              <span class="eyebrow">Technology Enthusiast &middot; Problem Solver &middot; Web Developer</span>
               <span class="status-dot" id="heroAvailability">Available for suitable freelance projects</span>
               <span class="mono-label" id="heroLocation">Uttar Pradesh, India</span>
             </div>
@@ -180,13 +187,13 @@
               <span class="hero-name__word"><span class="hero-name__char" style="--i:0;" aria-hidden="true">P</span><span class="hero-name__char" style="--i:1;" aria-hidden="true">r</span><span class="hero-name__char" style="--i:2;" aria-hidden="true">i</span><span class="hero-name__char" style="--i:3;" aria-hidden="true">n</span><span class="hero-name__char" style="--i:4;" aria-hidden="true">c</span><span class="hero-name__char" style="--i:5;" aria-hidden="true">e</span></span>
               <span class="hero-name__word hero-name__word--accent"><span class="hero-name__char" style="--i:6;" aria-hidden="true">P</span><span class="hero-name__char" style="--i:7;" aria-hidden="true">a</span><span class="hero-name__char" style="--i:8;" aria-hidden="true">t</span><span class="hero-name__char" style="--i:9;" aria-hidden="true">e</span><span class="hero-name__char" style="--i:10;" aria-hidden="true">l</span></span>
             </h1>
-            <h2 class="hero__supporting">Web Developer | Digital Solutions | Practical Technology Projects</h2>
+            <h2 class="hero__supporting hero-rise" style="--d:190ms;">Always Learning. Always Building. | Web Development &amp; Practical Tech</h2>
 
-            <p id="heroHeadline" class="hero__headline">Building reliable websites and the digital services that power them.</p>
-            <p id="heroBusinessLine" class="hero__business-line">Solutions Engineered for Small Business Growth.</p>
-            <p id="heroSubline" class="hero__sub">Practical web applications, interactive calculators, typing platforms, Excel workflows, and Zoho CRM support — built cleanly with long-term maintainability in mind.</p>
+            <p id="heroHeadline" class="hero__headline hero-rise" style="--d:260ms;">Building reliable websites and the digital services that power them.</p>
+            <p id="heroBusinessLine" class="hero__business-line hero-rise" style="--d:320ms;">Solutions Engineered for Small Business Growth.</p>
+            <p id="heroSubline" class="hero__sub hero-rise" style="--d:380ms;">Practical web applications, interactive calculators, typing platforms, Excel workflows, and Zoho CRM support — built cleanly with long-term maintainability in mind.</p>
 
-            <ul id="heroChips" class="hero__chips" aria-label="Core roles and interests">
+            <ul id="heroChips" class="hero__chips hero-rise" style="--d:440ms;" aria-label="Core roles and interests">
               <li class="tag">Software &amp; Web Developer</li>
               <li class="tag">BCA Student</li>
               <li class="tag">Computer Science Learner</li>
@@ -195,7 +202,7 @@
               <li class="tag">CRM Support Experience</li>
             </ul>
 
-            <div class="hero__actions">
+            <div class="hero__actions hero-rise" style="--d:500ms;">
               <a href="#projects" class="btn btn--primary">Explore My Work</a>
               <a href="#contact" class="btn btn--accent">Hire / Contact Prince</a>
               <button type="button" class="btn" data-open-resume>View Resume</button>
@@ -203,7 +210,7 @@
             </div>
 
             <!-- Female Voice Introduction Player -->
-            <div id="voiceDock" class="voice-dock" aria-label="Audio introduction player">
+            <div id="voiceDock" class="voice-dock hero-rise" style="--d:560ms;" aria-label="Audio introduction player">
               <audio id="introAudio" preload="none" src="assets/audio/prince-introduction.mp3">
                 <track kind="captions" src="assets/audio/prince-introduction.vtt" srclang="en-IN" label="English captions" default>
               </audio>
@@ -274,8 +281,8 @@
       <div class="container">
         <div class="section-header">
           <div class="section-header__lead">
-            <span class="eyebrow">01 / Profile &amp; Experience</span>
-            <h2 id="aboutTitle" class="section-title">Turning practical problems into clean, dependable digital tools.</h2>
+            <span class="eyebrow">01 / My Profile &amp; Experience</span>
+            <h2 id="aboutTitle" class="section-title">Curiosity-driven problem solver building clean, practical digital tools.</h2>
           </div>
           <button type="button" class="btn" data-open-resume>Open Official Resume (PDF)</button>
         </div>
@@ -283,23 +290,36 @@
         <div class="about-grid">
           <div>
             <div id="aboutProse" class="about-prose">
-              <p><strong>Prince Patel</strong> (also known online as <strong>Prince Patel Tech</strong>) is a BCA student, web developer, and digital solutions builder based in Uttar Pradesh, India. He focuses on practical web development — building useful web applications, interactive calculators, typing platforms, productivity applications, and organized Microsoft Excel workflows.</p>
-              <p>Across 18 public GitHub repositories, Prince develops projects using HTML and CSS, JavaScript, TypeScript, Next.js, Tailwind CSS, and Supabase alongside ongoing C programming and Python learning. Featured builds include <strong>KeyDrift</strong> (a PWA typing racing game), <strong>FocusFlow</strong> (an offline Pomodoro study planner), <strong>Prince 3D Driving</strong> (car racing game), <strong>Pro Matrix Calculator</strong>, <strong>Prince&rsquo;s SnackVerse</strong>, and <strong>Prince Pro Calculator 3D</strong>.</p>
-              <p>Before expanding freelance web and digital solutions, he worked as a CRM Support Executive at QP Pharma Limited (March 2025 &ndash; January 2026), gaining hands-on experience in Zoho CRM workflows, client communication, order tracking, invoices, quotations, and Excel reporting. Reach him directly via email at <a href="mailto:princeroyal4796@gmail.com">princeroyal4796@gmail.com</a>, WhatsApp, GitHub, or LinkedIn.</p>
+              <p>I’m <strong>Prince Patel</strong> — a technology enthusiast, practical problem solver, creative learner, and aspiring technology professional based in Uttar Pradesh, India. What drives me most is understanding how things work, finding what slows them down, and building dependable solutions that genuinely help people.</p>
+              <p>I enjoy learning independently through experimentation and hands-on work: developing responsive websites and digital utilities, organizing Excel workflows, exploring modern web technologies, and troubleshooting everyday computer hardware and software issues. Across 18 public GitHub repositories, I put ideas into practice through projects like <strong>KeyDrift</strong>, <strong>FocusFlow</strong>, calculators, and browser games.</p>
+              <p>Alongside independent building and my ongoing BCA journey, I worked as a CRM Support Executive at QP Pharma Limited (March 2025 &ndash; January 2026), gaining hands-on experience in Zoho CRM workflows, client communication, order tracking, invoices, quotations, and Excel reporting. Reach me directly via email at <a href="mailto:princeroyal4796@gmail.com">princeroyal4796@gmail.com</a>, WhatsApp, GitHub, or LinkedIn.</p>
             </div>
             <div id="aboutFacts" class="fact-strip">
-              <div class="fact-cell"><div class="fact-cell__label">Identity</div><div class="fact-cell__val">Prince Patel Tech</div></div>
-              <div class="fact-cell"><div class="fact-cell__label">Location</div><div class="fact-cell__val">Uttar Pradesh, India</div></div>
-              <div class="fact-cell"><div class="fact-cell__label">Experience</div><div class="fact-cell__val">CRM Support (11 mo)</div></div>
-              <div class="fact-cell"><div class="fact-cell__label">Open Source</div><div class="fact-cell__val">18 Public Repos</div></div>
+              <div class="fact-cell has-spotlight"><div class="fact-cell__label">Current Focus</div><div class="fact-cell__val">BCA &amp; Practical Tech</div></div>
+              <div class="fact-cell has-spotlight"><div class="fact-cell__label">Industry Experience</div><div class="fact-cell__val" data-count-target="11" data-count-suffix=" mo">CRM Support (11 mo)</div></div>
+              <div class="fact-cell has-spotlight"><div class="fact-cell__label">Problem Solving</div><div class="fact-cell__val" data-count-target="200" data-count-suffix="+ C">200+ C problems</div></div>
+              <div class="fact-cell has-spotlight"><div class="fact-cell__label">Open Source</div><div class="fact-cell__val" data-count-target="18" data-count-suffix=" repos">18 Public Repos</div></div>
+            </div>
+            <div class="profile-essence">
+              <p class="profile-essence__quote">“Always Learning. Always Building.”</p>
+              <span class="profile-essence__sign">Prince Patel · Uttar Pradesh, India</span>
             </div>
             <div id="whyWorkList" class="why-list"></div>
           </div>
 
           <aside aria-label="Experience and education timeline">
             <div class="panel" style="padding:1.5rem;">
-              <div class="mono-label" style="margin-bottom:0.85rem;">Experience &amp; Education Log</div>
-              <ol id="experienceList" class="timeline"></ol>
+              <div class="mono-label" style="margin-bottom:0.85rem;">Education &amp; Experience Journey</div>
+              <div class="edu-transition-bar" aria-label="Learning path transition">
+                <span>Biology Interest</span>
+                <span class="edu-transition-bar__arrow" aria-hidden="true">→</span>
+                <span>Tech Curiosity</span>
+                <span class="edu-transition-bar__arrow" aria-hidden="true">→</span>
+                <span>Hands-On Problem Solving</span>
+                <span class="edu-transition-bar__arrow" aria-hidden="true">→</span>
+                <span>BCA &amp; Web Building</span>
+              </div>
+              <ol id="experienceList" class="timeline timeline--enhanced"></ol>
             </div>
           </aside>
         </div>
@@ -307,13 +327,46 @@
     </section>
 
     <!-- ==================================================================== -->
-    <!-- 02 / SERVICES & TECHNICAL SKILLS                                     -->
+    <!-- 02 / MY STORY — FROM CURIOSITY TO TECHNOLOGY                         -->
     <!-- ==================================================================== -->
-    <section id="services" class="section reveal">
+    <section id="story" class="section reveal" aria-labelledby="storyTitle">
       <div class="container">
         <div class="section-header">
           <div class="section-header__lead">
-            <span class="eyebrow">02 / Services &amp; Capabilities</span>
+            <span class="eyebrow">02 / My Story</span>
+            <h2 id="storyTitle" class="section-title">From Curiosity to <em>Technology</em></h2>
+            <p class="section-desc">An honest look at how an early interest in Biology grew into hands-on problem solving, computer applications, and building useful digital tools.</p>
+          </div>
+          <span class="brand-motto">Let&rsquo;s Create Something Meaningful</span>
+        </div>
+
+        <div class="story-layout">
+          <div class="story-prose reveal-item" style="--stagger:60ms;">
+            <p>My journey did not begin directly in technology.</p>
+            <p>I initially studied Biology and had an academic interest in the biological sciences. Over time, my curiosity about computers, technology, and how things work started growing stronger.</p>
+            <p>I gradually became more interested in understanding technology practically — solving technical problems, exploring computers, and discovering how everyday systems actually function behind the screen.</p>
+            <p>Rather than limiting myself to theoretical learning, I started developing practical skills through experimentation, independent learning, and hands-on problem solving. I genuinely enjoy understanding how things work, identifying issues, and finding clean, workable solutions.</p>
+            <p>Today, I am pursuing my journey in computer applications and technology, continuously exploring web development, programming, digital tools, productivity, and practical technical skills.</p>
+            <p>My goal is to combine creativity, technical knowledge, and real-world problem solving to build useful digital solutions that make everyday work simpler and better.</p>
+          </div>
+
+          <div class="reveal-item" style="--stagger:140ms;">
+            <div class="mono-label" style="margin-bottom:0.75rem;">Interactive Journey Chapters</div>
+            <div id="storyChapters" class="story-chapters" role="group" aria-label="Journey chapters"></div>
+            <div id="storyChapterDetail" class="story-chapter-detail" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- 03 / SERVICES & PRACTICAL SKILLS                                     -->
+    <!-- ==================================================================== -->
+    <section id="services" class="section section--alt reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__lead">
+            <span class="eyebrow">03 / Services &amp; Capabilities</span>
             <h2 class="section-title">Solutions Engineered for <em>Small Business Growth.</em></h2>
             <p class="section-desc">Clear deliverables, practical technology choices, and direct communication — from responsive websites and calculators to Excel automation and Zoho CRM support.</p>
           </div>
@@ -326,12 +379,26 @@
           <article class="service-card"><div><span class="service-card__num">04 / SERVICE</span><h3 class="service-card__title">Excel &amp; Data Solutions</h3><p class="service-card__desc">Structured Microsoft Excel spreadsheets, MIS templates, lookup formulas, data cleaning, and Excel + AI workflows.</p></div></article>
         </div>
 
-        <div style="margin-top:3.5rem;">
-          <div class="section-header" style="margin-bottom:1.5rem;">
+        <div class="skills-showcase-wrap" id="practicalSkills">
+          <div class="section-header" style="margin-bottom:1.25rem;">
+            <div class="section-header__lead">
+              <span class="eyebrow">Practical Capabilities</span>
+              <h3 class="section-title" style="font-size:clamp(1.6rem,3vw,2.35rem);">My Skills &amp; <em>What I Can Do</em></h3>
+              <p class="section-desc">Click any category or skill below to see how it is applied in real life — represented honestly with zero invented certifications, years, or scores.</p>
+            </div>
+          </div>
+
+          <div id="practicalSkillsFilter" class="filter-bar skills-filter-bar" role="group" aria-label="Filter practical skills"></div>
+          <div id="practicalSkillsGrid" class="skills-cat-grid"></div>
+          <div id="skillInspector" class="skill-inspector" aria-live="polite"></div>
+        </div>
+
+        <div style="margin-top:3rem;">
+          <div class="section-header" style="margin-bottom:1.25rem;">
             <div>
-              <span class="eyebrow">Technical Toolkit</span>
-              <h3 class="section-title" style="font-size:clamp(1.45rem,2.6vw,2rem);">Skills &amp; Practical Focus</h3>
-              <p class="section-desc">Organized honestly by category — no invented proficiency percentages.</p>
+              <span class="eyebrow">Verified Technical Toolkit</span>
+              <h3 class="section-title" style="font-size:clamp(1.3rem,2.3vw,1.75rem);">Coursework &amp; Repository Focus</h3>
+              <p class="section-desc">Core tools directly backed by GitHub repositories, CRM work, and verified certificates.</p>
             </div>
           </div>
           <div id="skillsGrid" class="skills-grid">
@@ -343,9 +410,9 @@
     </section>
 
     <!-- ==================================================================== -->
-    <!-- 03 / VERIFIED GITHUB PROJECTS                                        -->
+    <!-- 04 / VERIFIED GITHUB PROJECTS                                        -->
     <!-- ==================================================================== -->
-    <section id="projects" class="section section--alt reveal">
+    <section id="projects" class="section reveal">
       <div class="container">
         <div class="section-header">
           <div class="section-header__lead">
@@ -415,13 +482,28 @@
           <summary>Earlier Iterations &amp; Archived GitHub Repositories (6)</summary>
           <ul id="archiveReposList" class="archive-list"></ul>
         </details>
+
+        <!-- Collaboration Call-to-Action -->
+        <div class="collab-cta has-spotlight reveal-item" style="--stagger:80ms;">
+          <div>
+            <span class="eyebrow">Open for Collaboration</span>
+            <h3 class="collab-cta__title">Have an Idea? <em>Let&rsquo;s Build It.</em></h3>
+            <p class="collab-cta__desc">Looking for a personal portfolio, a website, a digital solution or technical assistance? Let&rsquo;s connect and turn your idea into something meaningful.</p>
+          </div>
+          <div class="collab-cta__actions">
+            <button type="button" class="btn btn--primary" id="ctaStartProject">Start a Project</button>
+            <button type="button" class="btn btn--accent" id="ctaRequestPortfolio">Request a Portfolio</button>
+            <a href="https://wa.me/917268842331?text=Hi%20Prince!%20I%20would%20love%20to%20collaborate%20on%20a%20project%20or%20digital%20idea." target="_blank" rel="noopener noreferrer" class="btn" id="ctaCollaborate">Let&rsquo;s Collaborate ↗</a>
+            <button type="button" class="btn btn--ghost" id="ctaContactMe">Contact Me</button>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- ==================================================================== -->
-    <!-- 04 / KEYDRIFT — LIVE GAME TOP 10 (Replaces Old Fake Leaderboard)     -->
+    <!-- 05 / KEYDRIFT — LIVE GAME TOP 10 (Replaces Old Fake Leaderboard)     -->
     <!-- ==================================================================== -->
-    <section id="keydrift" class="section reveal">
+    <section id="keydrift" class="section section--alt reveal">
       <div class="container">
         <div class="section-header">
           <div class="section-header__lead">
@@ -471,7 +553,7 @@
     <!-- ==================================================================== -->
     <!-- 05 / THEME STUDIO (16 Genuinely Distinct CSS Token Themes)           -->
     <!-- ==================================================================== -->
-    <section id="themes" class="section section--alt reveal">
+    <section id="themes" class="section reveal">
       <div class="container">
         <div class="section-header">
           <div class="section-header__lead">
@@ -489,7 +571,7 @@
     <!-- ==================================================================== -->
     <!-- 06 / PRODUCT POSTERS & SAMPLE DESIGN CONCEPTS                        -->
     <!-- ==================================================================== -->
-    <section id="posters" class="section reveal">
+    <section id="posters" class="section section--alt reveal">
       <div class="container">
         <div class="section-header">
           <div class="section-header__lead">
@@ -507,7 +589,7 @@
     <!-- ==================================================================== -->
     <!-- 07 / TECHNICAL NOTES, BLOG & SECURE AI LAB                           -->
     <!-- ==================================================================== -->
-    <section id="blog" class="section section--alt reveal">
+    <section id="blog" class="section reveal">
       <div class="container">
         <div class="section-header">
           <div class="section-header__lead">
@@ -550,7 +632,7 @@
     <!-- ==================================================================== -->
     <!-- 08 / CERTIFICATIONS, MASTERCLASSES & AWARDS (Lower Portfolio Placement)-->
     <!-- ==================================================================== -->
-    <section id="certifications" class="section reveal">
+    <section id="certifications" class="section section--alt reveal">
       <div class="container">
         <div class="section-header">
           <div class="section-header__lead">
@@ -569,13 +651,13 @@
     <!-- ==================================================================== -->
     <!-- 09 / CONTACT, BOOKING & PROJECT BRIEF                                -->
     <!-- ==================================================================== -->
-    <section id="contact" class="section section--alt reveal">
+    <section id="contact" class="section reveal">
       <div class="container">
         <div class="section-header">
           <div class="section-header__lead">
-            <span class="eyebrow">09 / Start a Conversation</span>
+            <span class="eyebrow">10 / Start a Conversation</span>
             <h2 class="section-title">Hire Prince or <em>Send a Brief</em></h2>
-            <p class="section-desc">Reach out directly on WhatsApp, LinkedIn, GitHub, Instagram, or email — or submit a structured project brief below.</p>
+            <p class="section-desc">Connect regarding portfolio &amp; website development, small business digital solutions, technical assistance, Excel &amp; data work, freelance projects, or collaboration.</p>
           </div>
           <button type="button" class="btn btn--accent" data-open-booking>Book a Consultation</button>
         </div>
@@ -583,6 +665,10 @@
         <div class="contact-grid">
           <div style="display:flex; flex-direction:column; gap:1rem;">
             <div id="contactChannels" class="channel-list"></div>
+            <div class="panel copy-email-row">
+              <span>princeroyal4796@gmail.com</span>
+              <button type="button" class="btn btn--sm" id="copyEmailBtn" data-email="princeroyal4796@gmail.com">Copy Email</button>
+            </div>
             <div class="panel" style="padding:1.25rem;">
               <h3 style="margin:0 0 0.35rem; font-family:var(--font-heading); font-size:1rem;">Request a 15-Minute Consultation</h3>
               <p style="margin:0 0 0.9rem; font-size:0.86rem; color:var(--ink-secondary);">Choose a preferred IST slot to generate a downloadable <code>.ICS</code> calendar file and send a pre-filled WhatsApp confirmation request.</p>
@@ -592,7 +678,19 @@
 
           <div class="panel form-card">
             <h3 style="margin:0 0 0.25rem; font-family:var(--font-heading); font-size:1.25rem;">Submit a Project Brief</h3>
-            <p style="margin:0 0 1.25rem; font-size:0.86rem; color:var(--ink-secondary);">Validated form routed to <strong>princeroyal4796@gmail.com</strong> via FormSubmit, with spam honeypot and instant WhatsApp fallback.</p>
+            <p style="margin:0 0 1rem; font-size:0.86rem; color:var(--ink-secondary);">Validated form routed to <strong>princeroyal4796@gmail.com</strong> via FormSubmit, with spam honeypot and instant WhatsApp fallback.</p>
+
+            <div class="topic-chips-wrap">
+              <span class="topic-chips-label">What would you like to discuss?</span>
+              <div class="topic-chips" id="contactTopicChips" role="group" aria-label="Quick topic selector">
+                <button type="button" class="topic-chip" data-topic-service="Business Website" data-topic-placeholder="Tell me about the portfolio or website you need, preferred style, and pages…" aria-pressed="false">Portfolio &amp; Websites</button>
+                <button type="button" class="topic-chip" data-topic-service="Custom Digital" data-topic-placeholder="Share your business goal and the digital workflow or tool you want to build…" aria-pressed="false">Small Business Solutions</button>
+                <button type="button" class="topic-chip" data-topic-service="Troubleshooting" data-topic-placeholder="Describe your PC, software, or website issue and what you have already tried…" aria-pressed="false">Technical Assistance</button>
+                <button type="button" class="topic-chip" data-topic-service="Excel" data-topic-placeholder="Tell me about your spreadsheet, MIS report, or data entry requirements…" aria-pressed="false">Excel &amp; Data Work</button>
+                <button type="button" class="topic-chip" data-topic-service="Custom Web Application" data-topic-placeholder="Outline your freelance project idea, timeline, and key features…" aria-pressed="false">Freelance Projects</button>
+                <button type="button" class="topic-chip" data-topic-service="Other" data-topic-placeholder="Share your collaboration idea or opportunity details…" aria-pressed="false">Collaboration</button>
+              </div>
+            </div>
 
             <form id="projectBriefForm" novalidate enctype="multipart/form-data">
               <!-- Spam honeypot (must stay blank) -->
@@ -656,6 +754,13 @@
   <!-- ====================================================================== -->
   <footer class="site-footer" role="contentinfo">
     <div class="container">
+      <div class="prince-signature-strip">
+        <span class="footer-tagline-line">Let&rsquo;s Create Something Meaningful</span>
+        <svg class="prince-signature-svg" viewBox="0 0 180 42" fill="none" aria-hidden="true">
+          <path d="M12 31 C16 14, 24 6, 30 9 C36 12, 24 22, 16 21 C24 19, 36 18, 42 26 C46 19, 53 18, 56 26 C60 20, 66 20, 70 27 C76 18, 84 18, 88 26 C95 24, 102 18, 108 19 C112 20, 106 27, 114 26 C126 24, 146 21, 168 23" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="mono-label" style="color:var(--footer-muted);">Always Learning. Always Building.</span>
+      </div>
       <div class="footer-grid">
         <div class="footer-col">
           <div style="display:flex; align-items:center; gap:0.7rem; margin-bottom:0.85rem;">
@@ -671,7 +776,8 @@
         <div class="footer-col">
           <h4>Sections</h4>
           <ul class="footer-links">
-            <li><a href="#about">About &amp; Experience</a></li>
+            <li><a href="#about">My Profile &amp; Experience</a></li>
+            <li><a href="#story">My Story</a></li>
             <li><a href="#services">Services &amp; Skills</a></li>
             <li><a href="#projects">GitHub Projects</a></li>
             <li><a href="#keydrift">KeyDrift Top 10</a></li>
@@ -695,8 +801,8 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 Prince Patel · Uttar Pradesh, India. Built cleanly with zero exposed API keys.</span>
-        <span>Static GitHub Pages Ready · JSON Content Architecture</span>
+        <span>&copy; 2026 Designed &amp; Built by Prince Patel · Uttar Pradesh, India. Zero exposed API keys.</span>
+        <span>Always Learning. Always Building. · JSON Content Architecture</span>
       </div>
     </div>
   </footer>
@@ -803,6 +909,7 @@
   <script defer src="assets/js/blog-ai.js"></script>
   <script defer src="assets/js/certificates.js"></script>
   <script defer src="assets/js/contact.js"></script>
+  <script defer src="assets/js/enhancements.js"></script>
   <script defer src="assets/js/app.js"></script>
 </body>
 </html>
